@@ -102,6 +102,7 @@ jobs:
           - lpc55s16
           - lpc55s69_cm33_core0
           - lpc55s69_cm33_core1
+          - mkl82z7
     steps:
       - uses: actions/checkout@v6
       - name: Cache Dependencies
@@ -155,6 +156,7 @@ jobs:
           - lpc55s16
           - lpc55s69_cm33_core0
           - lpc55s69_cm33_core1
+          - mkl82z7
     steps:
       - uses: actions/checkout@v6
       - name: Cache Dependencies

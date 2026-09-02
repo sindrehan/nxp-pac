@@ -1,0 +1,60 @@
+# Kinetis LLWU (Low-Leakage Wakeup Unit).
+# PE1..PE8 each hold four 2-bit WUPEn fields, PF1..PF4 each hold eight WUFn
+# flags. They become register arrays with field arrays, so wakeup pin `n` is
+# `pe(n / 4).wupe(n % 4)` and `pf(n / 8).wuf(n % 8)`.
+transforms:
+  - !MergeEnums
+    from: llwu::vals::Wupe\d+
+    to: llwu::vals::Wupe
+
+  - !MergeFieldsets
+    from: llwu::regs::Pe\d
+    to: llwu::regs::Pe
+    main: llwu::regs::Pe1
+    check: NoCheck
+  - !RenameFields
+    fieldset: llwu::regs::Pe
+    from: wupe(\d+)
+    to: wupe$1
+  - !MakeFieldArray
+    fieldsets: llwu::regs::Pe
+    from: wupe\d+
+    to: wupe
+  - !MakeRegisterArray
+    blocks: llwu::Llwu
+    from: pe\d
+    to: pe
+
+  - !MergeFieldsets
+    from: llwu::regs::Pf\d
+    to: llwu::regs::Pf
+    main: llwu::regs::Pf1
+    check: NoCheck
+  - !MakeFieldArray
+    fieldsets: llwu::regs::Pf
+    from: wuf\d+
+    to: wuf
+  - !MakeRegisterArray
+    blocks: llwu::Llwu
+    from: pf\d
+    to: pf
+
+  - !MakeFieldArray
+    fieldsets: llwu::regs::Me
+    from: wume\d
+    to: wume
+  - !MakeFieldArray
+    fieldsets: llwu::regs::Mf5
+    from: mwuf\d
+    to: mwuf
+
+  - !MergeEnums
+    from: llwu::vals::Filt\d(Filte|Filtf|Filtsel)
+    to: llwu::vals::$1
+  - !MergeFieldsets
+    from: llwu::regs::Filt\d
+    to: llwu::regs::Filt
+  - !MakeRegisterArray
+    blocks: llwu::Llwu
+    from: filt\d
+    to: filt

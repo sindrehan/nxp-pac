@@ -1,0 +1,87 @@
+# Kinetis PORT (pin control and interrupts): five identical instances with 32
+# PCRn registers each. Merge into one `port::Port` block with a `pcr` register
+# array and shared field/enum types.
+transforms:
+  # All PCRn registers share the same field layout and enums.
+  - !MergeEnums
+    from: port[a-e]::vals::Pcr\d+(Ps|Pe|Sre|Pfe|Ode|Lk|Irqc|Isf|Mux)
+    to: port::vals::$1
+
+  - !MergeFieldsets
+    from: port[a-e]::regs::Pcr\d+
+    to: port::regs::Pcr
+
+  # Use plain numbered variants for the pin mux, like the MCX PORT transform.
+  - !DeleteEnumVariants
+    enum: port::vals::Mux
+    from: .*
+  - !AddEnumVariants
+    enum: port::vals::Mux
+    variants:
+      - { name: Mux0, value: 0, description: "Pin disabled (Alternative 0) (analog)." }
+      - { name: Mux1, value: 1, description: "Alternative 1 (GPIO)." }
+      - { name: Mux2, value: 2, description: "Alternative 2 (chip-specific)." }
+      - { name: Mux3, value: 3, description: "Alternative 3 (chip-specific)." }
+      - { name: Mux4, value: 4, description: "Alternative 4 (chip-specific)." }
+      - { name: Mux5, value: 5, description: "Alternative 5 (chip-specific)." }
+      - { name: Mux6, value: 6, description: "Alternative 6 (chip-specific)." }
+      - { name: Mux7, value: 7, description: "Alternative 7 (chip-specific)." }
+
+  # Global pin control (low/high) and interrupt configuration (low/high)
+  # registers: 16 write-enable bits each. Interrupt status: 32 flag bits.
+  - !DeleteEnums
+    from: port[a-e]::vals::(Gpclr|Gpchr)Gpwe
+  - !DeleteEnums
+    from: port[a-e]::vals::(Giclr|Gichr)Giwe
+  - !DeleteEnums
+    from: port[a-e]::vals::IsfrIsf
+
+  - !DeleteFields
+    fieldset: port[a-e]::regs::(Gpclr|Gpchr)
+    from: gpwe
+  - !AddFields
+    fieldset: port[a-e]::regs::(Gpclr|Gpchr)
+    fields:
+      - name: gpwe
+        description: Global Pin Write Enable
+        bit_offset: 16
+        bit_size: 1
+        array: { len: 16, stride: 1 }
+
+  - !DeleteFields
+    fieldset: port[a-e]::regs::(Giclr|Gichr)
+    from: giwe
+  - !AddFields
+    fieldset: port[a-e]::regs::(Giclr|Gichr)
+    fields:
+      - name: giwe
+        description: Global Interrupt Write Enable
+        bit_offset: 0
+        bit_size: 1
+        array: { len: 16, stride: 1 }
+
+  - !DeleteFields
+    fieldset: port[a-e]::regs::Isfr
+    from: isf
+  - !AddFields
+    fieldset: port[a-e]::regs::Isfr
+    fields:
+      - name: isf
+        description: Interrupt Status Flag
+        bit_offset: 0
+        bit_size: 1
+        array: { len: 32, stride: 1 }
+
+  - !MergeFieldsets
+    from: port[a-e]::regs::(Gpclr|Gpchr|Giclr|Gichr|Isfr)
+    to: port::regs::$1
+
+  - !MergeBlocks
+    from: port[a-e]::Port[a-e]
+    to: port::Port
+    check: Layout
+
+  - !MakeRegisterArray
+    blocks: port::Port
+    from: pcr\d+
+    to: pcr

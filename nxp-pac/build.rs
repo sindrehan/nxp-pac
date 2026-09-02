@@ -16,13 +16,14 @@ fn main() {
         name.starts_with("CARGO_FEATURE_MIMXRT")
             || name.starts_with("CARGO_FEATURE_MCX")
             || name.starts_with("CARGO_FEATURE_LPC55")
+            || name.starts_with("CARGO_FEATURE_MKL")
     });
     let chip = chips
         .next()
-        .expect("No mimxrt/mcx/lpc Cargo feature enabled");
+        .expect("No mimxrt/mcx/lpc/mkl Cargo feature enabled");
     assert!(
         chips.next().is_none(),
-        "Multiple mimxrt/mcx/lpc Cargo features enabled"
+        "Multiple mimxrt/mcx/lpc/mkl Cargo features enabled"
     );
     let chip = chip
         .strip_prefix("CARGO_FEATURE_")

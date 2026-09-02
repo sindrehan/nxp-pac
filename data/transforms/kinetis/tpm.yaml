@@ -1,0 +1,37 @@
+# Kinetis TPM (Timer/PWM Module). Instances differ only in channel count
+# (TPM0 has 6 channels, TPM1/TPM2 have 2), so TPM0 is used as the prototype.
+transforms:
+  - !MakeFieldArray
+    fieldsets: tpm\d::regs::Status
+    from: ch\df
+    to: chf
+
+  - !MakeFieldArray
+    fieldsets: tpm\d::regs::Combine
+    from: combine\d
+    to: combine
+  - !MakeFieldArray
+    fieldsets: tpm\d::regs::Combine
+    from: comswap\d
+    to: comswap
+
+  - !MakeFieldArray
+    fieldsets: tpm\d::regs::Pol
+    from: pol\d
+    to: pol
+
+  - !MergeEnums
+    from: tpm\d::vals::(.+)
+    to: tpm::vals::$1
+
+  - !MergeFieldsets
+    from: tpm\d::regs::(.+)
+    to: tpm::regs::$1
+    main: tpm0::regs::.+
+    check: NoCheck
+
+  - !MergeBlocks
+    from: tpm\d::Tpm\d
+    to: tpm::Tpm
+    main: tpm0::Tpm0
+    check: NoCheck

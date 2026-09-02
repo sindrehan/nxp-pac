@@ -1,0 +1,14 @@
+includes:
+  - sanitize.yaml
+  - useless.yaml
+
+  - kinetis/gpio.yaml
+  - kinetis/port.yaml
+  - kinetis/tpm.yaml
+  - kinetis/dma.yaml
+  - kinetis/llwu.yaml
+  - kinetis/instances.yaml
+
+  - remove-suffix.yaml
+transforms:
+  - !Sort

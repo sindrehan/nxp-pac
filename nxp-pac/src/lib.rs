@@ -22,6 +22,8 @@ mod pac {
     feature = "mcxn947_cm33_core1",
     path = "./chips/mcxn947_cm33_core1/mod.rs"
 )]
+// Kinetis L
+#[cfg_attr(feature = "mkl82z7", path = "./chips/mkl82z7/mod.rs")]
 // LPC55S16
 #[cfg_attr(feature = "lpc55s16", path = "./chips/lpc55s16/mod.rs")]
 // LPC55S69

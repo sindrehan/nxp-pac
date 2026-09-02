@@ -101,4 +101,6 @@ pub const CHIPS: &[ChipDescription] = &[
     ChipDescription { chip: "MCXA566", metadata: Some("MCXA566"), cores: &["MCXA566"], metapac: true, svd_source: SvdSource::McuxSocSvd },
     ChipDescription { chip: "MCXA567", metadata: Some("MCXA567"), cores: &["MCXA567"], metapac: true, svd_source: SvdSource::McuxSocSvd },
     ChipDescription { chip: "MCXA577", metadata: Some("MCXA577"), cores: &["MCXA577"], metapac: true, svd_source: SvdSource::McuxSocSvd },
+    // Kinetis L. Not present in mcux-soc-svd, the SVD comes from the MCUXpresso SDK (devices/MKL82Z7/MKL82Z7.xml).
+    ChipDescription { chip: "MKL82Z7", metadata: None, cores: &["MKL82Z7"], metapac: false, svd_source: SvdSource::Local },
 ];

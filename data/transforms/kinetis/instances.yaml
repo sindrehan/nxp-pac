@@ -1,0 +1,85 @@
+# Identical peripheral instances on Kinetis parts. The SVD spells every
+# instance out in full (no derivedFrom), so merge them into one block each.
+# Also drops the pseudo-peripheral for the flash configuration field and
+# aligns the QuadSPI name with its interrupt/clock-gate name.
+transforms:
+  # The flash configuration field at 0x400 is not a peripheral; it is placed
+  # in flash by the linker script.
+  - !DeletePeripherals
+    devices: .*
+    from: FTFA_FlashConfig
+  - !Delete
+    from: ftfa_flash_config::.*
+
+  # Identical peripheral instances.
+  - !MergeEnums
+    from: lpuart\d::vals::(.+)
+    to: lpuart::vals::$1
+  - !MergeFieldsets
+    from: lpuart\d::regs::(.+)
+    to: lpuart::regs::$1
+  - !MergeBlocks
+    from: lpuart\d::Lpuart\d
+    to: lpuart::Lpuart
+    check: Layout
+
+  - !MergeEnums
+    from: spi\d::vals::(.+)
+    to: spi::vals::$1
+  - !MergeFieldsets
+    from: spi\d::regs::(.+)
+    to: spi::regs::$1
+  # SPI1's slave-mode views of CTAR0/PUSHR reuse the master fieldsets in the
+  # SVD. Use SPI0 (which has the distinct slave fieldsets) as the prototype.
+  - !MergeBlocks
+    from: spi\d::Spi\d
+    to: spi::Spi
+    main: spi0::Spi0
+    check: NoCheck
+
+  - !MergeEnums
+    from: i2c\d::vals::(.+)
+    to: i2c::vals::$1
+  - !MergeFieldsets
+    from: i2c\d::regs::(.+)
+    to: i2c::regs::$1
+  - !MergeBlocks
+    from: i2c\d::I2c\d
+    to: i2c::I2c
+    check: Layout
+
+  - !MergeEnums
+    from: lptmr\d::vals::(.+)
+    to: lptmr::vals::$1
+  - !MergeFieldsets
+    from: lptmr\d::regs::(.+)
+    to: lptmr::regs::$1
+  - !MergeBlocks
+    from: lptmr\d::Lptmr\d
+    to: lptmr::Lptmr
+    check: Layout
+
+  - !MergeEnums
+    from: emvsim\d::vals::(.+)
+    to: emvsim::vals::$1
+  - !MergeFieldsets
+    from: emvsim\d::regs::(.+)
+    to: emvsim::regs::$1
+  - !MergeBlocks
+    from: emvsim\d::Emvsim\d
+    to: emvsim::Emvsim
+    check: Layout
+
+  # QuadSPI0 -> QSPI0, matching the interrupt and SIM clock gate names.
+  - !RenamePeripherals
+    from: QuadSPI0
+    to: QSPI0
+  - !Rename
+    from: quad_spi0::(.*)
+    to: qspi::$1
+    type: All
+  - !Rename
+    from: qspi::QuadSpi0
+    to: qspi::Qspi
+    type: Block
+

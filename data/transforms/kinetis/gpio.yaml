@@ -1,0 +1,68 @@
+# Kinetis GPIO: five identical ports (GPIOA..GPIOE) plus their single-cycle
+# aliases (FGPIOA..FGPIOE). Merge them into one `gpio::Gpio` block and turn the
+# 32-bit "one bit per pin" fields into bit arrays.
+transforms:
+  - !DeleteEnums
+    from: f?gpio[a-e]::vals::(Pdd|Pdi|Pdo|Ptco|Ptso|Ptto)
+
+  - !DeleteFields
+    fieldset: f?gpio[a-e]::regs::(Pdor|Psor|Pcor|Ptor|Pdir|Pddr)
+    from: .*
+
+  - !AddFields
+    fieldset: f?gpio[a-e]::regs::Pdor
+    fields:
+      - name: pdo
+        description: Port Data Output
+        bit_offset: 0
+        bit_size: 1
+        array: { len: 32, stride: 1 }
+  - !AddFields
+    fieldset: f?gpio[a-e]::regs::Psor
+    fields:
+      - name: ptso
+        description: Port Set Output
+        bit_offset: 0
+        bit_size: 1
+        array: { len: 32, stride: 1 }
+  - !AddFields
+    fieldset: f?gpio[a-e]::regs::Pcor
+    fields:
+      - name: ptco
+        description: Port Clear Output
+        bit_offset: 0
+        bit_size: 1
+        array: { len: 32, stride: 1 }
+  - !AddFields
+    fieldset: f?gpio[a-e]::regs::Ptor
+    fields:
+      - name: ptto
+        description: Port Toggle Output
+        bit_offset: 0
+        bit_size: 1
+        array: { len: 32, stride: 1 }
+  - !AddFields
+    fieldset: f?gpio[a-e]::regs::Pdir
+    fields:
+      - name: pdi
+        description: Port Data Input
+        bit_offset: 0
+        bit_size: 1
+        array: { len: 32, stride: 1 }
+  - !AddFields
+    fieldset: f?gpio[a-e]::regs::Pddr
+    fields:
+      - name: pdd
+        description: Port Data Direction
+        bit_offset: 0
+        bit_size: 1
+        array: { len: 32, stride: 1 }
+
+  - !MergeFieldsets
+    from: f?gpio[a-e]::regs::(.+)
+    to: gpio::regs::$1
+
+  - !MergeBlocks
+    from: f?gpio[a-e]::(Fgpio|Gpio)[a-e]
+    to: gpio::Gpio
+    check: Layout

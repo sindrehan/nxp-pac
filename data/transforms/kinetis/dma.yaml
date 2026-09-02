@@ -1,0 +1,27 @@
+# Kinetis eDMA: turn the per-channel bits of the ERQ/EEI/INT/ERR/HRS/EARS
+# registers into bit arrays. The TCDs are already register arrays in the SVD.
+transforms:
+  - !MakeFieldArray
+    fieldsets: dma::regs::Erq
+    from: erq\d
+    to: erq
+  - !MakeFieldArray
+    fieldsets: dma::regs::Eei
+    from: eei\d
+    to: eei
+  - !MakeFieldArray
+    fieldsets: dma::regs::Int
+    from: int\d
+    to: int
+  - !MakeFieldArray
+    fieldsets: dma::regs::Err
+    from: err\d
+    to: err
+  - !MakeFieldArray
+    fieldsets: dma::regs::Hrs
+    from: hrs\d
+    to: hrs
+  - !MakeFieldArray
+    fieldsets: dma::regs::Ears
+    from: edreq\d
+    to: edreq

@@ -24,7 +24,8 @@ flavors = [
     { regex_feature = "mimxrt1.*",  target = "thumbv7em-none-eabihf" },
     { regex_feature = "mimxrt6.*",  target = "thumbv8m.main-none-eabihf" },
     { regex_feature = "mcx.*",      target = "thumbv8m.main-none-eabihf" },
-    { regex_feature = "lpc55s.*", target = "thumbv8m.main-none-eabihf" }
+    { regex_feature = "lpc55s.*", target = "thumbv8m.main-none-eabihf" },
+    { regex_feature = "mkl.*",     target = "thumbv6m-none-eabi" }
 ]
 
 [dependencies]
@@ -128,6 +129,9 @@ mcxa557 = ["_metapac"]
 mcxa566 = ["_metapac"]
 mcxa567 = ["_metapac"]
 mcxa577 = ["_metapac"]
+
+## Kinetis L
+mkl82z7 = []
 
 ## LPC55S16
 lpc55s16 = []

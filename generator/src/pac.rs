@@ -17,8 +17,9 @@ pub fn generate_core(
 ) -> anyhow::Result<()> {
     if !fs::exists(svd)? {
         bail!(
-            "SVD file for {} does not exist. help: did you clone submodules?",
-            core
+            "SVD file for {} does not exist at {}. help: did you clone submodules?",
+            core,
+            svd.display()
         );
     }
 

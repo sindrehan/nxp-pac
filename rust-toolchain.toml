@@ -4,4 +4,5 @@ components = [ "rust-src", "rustfmt", "clippy" ]
 targets = [
     "thumbv7em-none-eabihf",
     "thumbv8m.main-none-eabihf",
+    "thumbv6m-none-eabi",
 ]

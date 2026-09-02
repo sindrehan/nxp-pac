@@ -37,10 +37,7 @@ fn extract_chip(
 ) -> Result<()> {
     let current_dir = env::current_dir()?;
 
-    let chip_src_dir = current_dir
-        .join("data")
-        .join("mcux-soc-svd")
-        .join(chip_description.chip);
+    let chip_src_dir = chip_description.svd_dir(&current_dir);
 
     for core in chip_description.cores {
         let svd = chip_src_dir.join(core).with_extension("xml");

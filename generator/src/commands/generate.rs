@@ -86,11 +86,7 @@ fn generate_chip(
         if feature.metapac {
             generate_metapac(current, core, output)?;
         } else {
-            let svd = current
-                .join("data/mcux-soc-svd")
-                .join(feature.chip)
-                .join(core)
-                .with_extension("xml");
+            let svd = feature.svd_dir(current).join(core).with_extension("xml");
             let chips_dir = current.join("nxp-pac/src/chips");
             let transforms_dir = current.join("data/transforms");
             crate::pac::generate_core(&svd, &chips_dir, &transforms_dir, core)

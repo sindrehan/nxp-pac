@@ -33,7 +33,8 @@ Options:
 ## Updating
 
 The chips supported by this project are defined in [`lib.rs`](/generator/src/lib.rs).
-The SVDs can be selected from the submodule in `data/mcux-soc-svd`.
+The SVDs can be selected from the submodule in `data/mcux-soc-svd`, or, for chips that are not published
+there, from `data/svd/<CHIP>/<CORE>.xml` (set `svd_source: SvdSource::Local` in `lib.rs`).
 These SVDs are transformed using definitions in [`data/transforms`](/data/transforms).
 Refer to the [chiptool](https://github.com/embassy-rs/chiptool/) project to find out how these transforms work.
 

@@ -71,8 +71,7 @@ Because the crate is in transition, some of them use the PAC method, and some of
 The [`data`](/data) directory contains the vendor SVD checkout, legacy metadata,
 and extraction transforms. Import is an explicit onboarding pipeline; its scratch
 output never automatically replaces curated input. SVDs normally come from the
-`mcux-soc-svd` submodule; chips that NXP does not publish there (currently the
-Kinetis MKL82Z7) keep their SVD in [`data/svd`](/data/svd).
+`mcux-soc-svd` submodule; additional SVDs live in [`data/svd`](/data/svd).
 
 The [`nxp-pac/data`](/nxp-pac/data) directory contains the authoritative MetaPAC
 chip metadata and curated peripheral YAML. Maintain these files directly. Cargo

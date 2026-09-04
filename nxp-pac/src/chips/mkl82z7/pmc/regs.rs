@@ -328,6 +328,18 @@ impl Regsc {
     pub const fn set_bgen(&mut self, val: bool) {
         self.0 = (self.0 & !(0x01 << 4usize)) | (((val as u8) & 0x01) << 4usize);
     }
+    #[doc = "High Power Source Bias in VLPS Operation."]
+    #[must_use]
+    #[inline(always)]
+    pub const fn hpsb(&self) -> bool {
+        let val = (self.0 >> 5usize) & 0x01;
+        val != 0
+    }
+    #[doc = "High Power Source Bias in VLPS Operation."]
+    #[inline(always)]
+    pub const fn set_hpsb(&mut self, val: bool) {
+        self.0 = (self.0 & !(0x01 << 5usize)) | (((val as u8) & 0x01) << 5usize);
+    }
     #[doc = "VLPx Option."]
     #[must_use]
     #[inline(always)]
@@ -354,6 +366,7 @@ impl core::fmt::Debug for Regsc {
             .field("regons", &self.regons())
             .field("ackiso", &self.ackiso())
             .field("bgen", &self.bgen())
+            .field("hpsb", &self.hpsb())
             .field("vlpo", &self.vlpo())
             .finish()
     }
@@ -363,11 +376,12 @@ impl defmt::Format for Regsc {
     fn format(&self, f: defmt::Formatter) {
         defmt::write!(
             f,
-            "Regsc {{ bgbe: {=bool:?}, regons: {=bool:?}, ackiso: {=bool:?}, bgen: {=bool:?}, vlpo: {=bool:?} }}",
+            "Regsc {{ bgbe: {=bool:?}, regons: {=bool:?}, ackiso: {=bool:?}, bgen: {=bool:?}, hpsb: {=bool:?}, vlpo: {=bool:?} }}",
             self.bgbe(),
             self.regons(),
             self.ackiso(),
             self.bgen(),
+            self.hpsb(),
             self.vlpo()
         )
     }

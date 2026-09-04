@@ -11,4 +11,12 @@ includes:
 
   - remove-suffix.yaml
 transforms:
+  - !AddFields
+    fieldset: pmc::regs::Regsc
+    fields:
+      - name: hpsb
+        description: High Power Source Bias in VLPS Operation.
+        bit_offset: 5
+        bit_size: 1
+
   - !Sort

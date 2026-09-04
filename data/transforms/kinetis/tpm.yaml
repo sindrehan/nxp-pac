@@ -1,5 +1,6 @@
-# Kinetis TPM (Timer/PWM Module). Instances differ only in channel count
-# (TPM0 has 6 channels, TPM1/TPM2 have 2), so TPM0 is used as the prototype.
+# Kinetis TPM (Timer/PWM Module). TPM0 has six channels, while TPM1 and
+# TPM2 have two. Keep separate register blocks so the generated channel
+# accessors enforce the correct bounds.
 transforms:
   - !MakeFieldArray
     fieldsets: tpm\d::regs::Status
@@ -24,14 +25,22 @@ transforms:
     from: tpm\d::vals::(.+)
     to: tpm::vals::$1
 
-  - !MergeFieldsets
-    from: tpm\d::regs::(.+)
-    to: tpm::regs::$1
-    main: tpm0::regs::.+
-    check: NoCheck
-
-  - !MergeBlocks
-    from: tpm\d::Tpm\d
+  - !Rename
+    from: tpm0::(.*)
+    to: tpm::$1
+    type: All
+  - !Rename
+    from: tpm::Tpm0
     to: tpm::Tpm
-    main: tpm0::Tpm0
-    check: NoCheck
+    type: Block
+
+  - !MergeFieldsets
+    from: tpm[12]::regs::(.+)
+    to: tpm_small::regs::$1
+    main: tpm1::regs::.+
+    check: Layout
+  - !MergeBlocks
+    from: tpm[12]::Tpm[12]
+    to: tpm_small::Tpm
+    main: tpm1::Tpm1
+    check: Layout

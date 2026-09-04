@@ -2390,7 +2390,7 @@ pub const PERIPHERALS: &[Peripheral] = &[
         }),
     },
     Peripheral {
-        name: "QUADSPI0",
+        name: "QSPI0",
         address: 0x4005A000,
         driver_name: "",
         signals: &[

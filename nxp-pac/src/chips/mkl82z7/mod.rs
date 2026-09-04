@@ -101,9 +101,9 @@ pub const PIT0: pit::Pit = unsafe { pit::Pit::from_ptr(0x4003_7000usize as _) };
 #[doc = "Timer/PWM Module"]
 pub const TPM0: tpm::Tpm = unsafe { tpm::Tpm::from_ptr(0x4003_8000usize as _) };
 #[doc = "Timer/PWM Module"]
-pub const TPM1: tpm::Tpm = unsafe { tpm::Tpm::from_ptr(0x4003_9000usize as _) };
+pub const TPM1: tpm_small::Tpm = unsafe { tpm_small::Tpm::from_ptr(0x4003_9000usize as _) };
 #[doc = "Timer/PWM Module"]
-pub const TPM2: tpm::Tpm = unsafe { tpm::Tpm::from_ptr(0x4003_a000usize as _) };
+pub const TPM2: tpm_small::Tpm = unsafe { tpm_small::Tpm::from_ptr(0x4003_a000usize as _) };
 #[doc = "Analog-to-Digital Converter"]
 pub const ADC0: adc::Adc = unsafe { adc::Adc::from_ptr(0x4003_b000usize as _) };
 #[doc = "Secure Real Time Clock"]
@@ -147,7 +147,7 @@ pub const LPUART1: lpuart::Lpuart = unsafe { lpuart::Lpuart::from_ptr(0x4005_500
 #[doc = "Universal Asynchronous Receiver/Transmitter"]
 pub const LPUART2: lpuart::Lpuart = unsafe { lpuart::Lpuart::from_ptr(0x4005_6000usize as _) };
 #[doc = "QuadSPI"]
-pub const QUADSPI0: qspi::Qspi = unsafe { qspi::Qspi::from_ptr(0x4005_a000usize as _) };
+pub const QSPI0: qspi::Qspi = unsafe { qspi::Qspi::from_ptr(0x4005_a000usize as _) };
 #[doc = "The FLEXIO Memory Map/Register Definition can be found here."]
 pub const FLEXIO0: flexio::Flexio = unsafe { flexio::Flexio::from_ptr(0x4005_f000usize as _) };
 #[doc = "External Watchdog Monitor"]
@@ -247,6 +247,7 @@ pub mod sim;
 pub mod smc;
 pub mod spi;
 pub mod tpm;
+pub mod tpm_small;
 pub mod trng;
 pub mod tsi;
 pub mod usb;

@@ -1134,7 +1134,7 @@
       ]
     },
     {
-      "name": "QUADSPI0",
+      "name": "QSPI0",
       "address": "0x4005A000",
       "signals": [
         {

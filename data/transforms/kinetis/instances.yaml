@@ -70,9 +70,9 @@ transforms:
     to: emvsim::Emvsim
     check: Layout
 
-  # QuadSPI0 -> QSPI0, matching the interrupt and SIM clock gate names.
+  # QUADSPI0 -> QSPI0, matching the interrupt and SIM clock gate names.
   - !RenamePeripherals
-    from: QuadSPI0
+    from: QUADSPI0
     to: QSPI0
   - !Rename
     from: quad_spi0::(.*)
@@ -82,4 +82,3 @@ transforms:
     from: qspi::QuadSpi0
     to: qspi::Qspi
     type: Block
-

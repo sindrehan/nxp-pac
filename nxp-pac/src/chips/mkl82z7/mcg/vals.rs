@@ -231,8 +231,10 @@ pub enum Range {
     _00 = 0x0,
     #[doc = "Encoding 1 - High frequency range selected for the crystal oscillator."]
     _01 = 0x01,
-    _RESERVED_2 = 0x02,
-    _RESERVED_3 = 0x03,
+    #[doc = "Encoding 2 - Very high frequency range selected for the crystal oscillator."]
+    _10 = 0x02,
+    #[doc = "Encoding 2 - Very high frequency range selected for the crystal oscillator."]
+    _11 = 0x03,
 }
 impl Range {
     #[inline(always)]

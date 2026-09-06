@@ -94923,6 +94923,16 @@
                   <description>Encoding 1 - High frequency range selected for the crystal oscillator .</description>
                   <value>#01</value>
                 </enumeratedValue>
+                <enumeratedValue>
+                  <name>10</name>
+                  <description>Encoding 2 - Very high frequency range selected for the crystal oscillator.</description>
+                  <value>#10</value>
+                </enumeratedValue>
+                <enumeratedValue>
+                  <name>11</name>
+                  <description>Encoding 2 - Very high frequency range selected for the crystal oscillator.</description>
+                  <value>#11</value>
+                </enumeratedValue>
               </enumeratedValues>
             </field>
             <field>

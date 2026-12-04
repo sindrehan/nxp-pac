@@ -26,6 +26,7 @@ impl Default for Pcor {
         Pcor(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pcor {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pcor")
@@ -133,6 +134,7 @@ impl Default for Pddr {
         Pddr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pddr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pddr")
@@ -240,6 +242,7 @@ impl Default for Pdir {
         Pdir(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pdir {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pdir")
@@ -347,6 +350,7 @@ impl Default for Pdor {
         Pdor(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pdor {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pdor")
@@ -454,6 +458,7 @@ impl Default for Psor {
         Psor(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Psor {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Psor")
@@ -561,6 +566,7 @@ impl Default for Ptor {
         Ptor(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ptor {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ptor")

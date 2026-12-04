@@ -1,5 +1,6 @@
 #[repr(u8)]
-#[derive(Copy, Clone, Debug, Eq, PartialEq, Ord, PartialOrd)]
+#[derive(Copy, Clone, Eq, PartialEq, Ord, PartialOrd)]
+#[cfg_attr(feature = "debug", derive(Debug))]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 pub enum OscDiv {
     #[doc = "use ring oscillator with no divide."]
@@ -34,7 +35,8 @@ impl From<OscDiv> for u8 {
     }
 }
 #[repr(u8)]
-#[derive(Copy, Clone, Debug, Eq, PartialEq, Ord, PartialOrd)]
+#[derive(Copy, Clone, Eq, PartialEq, Ord, PartialOrd)]
+#[cfg_attr(feature = "debug", derive(Debug))]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 pub enum SampMode {
     #[doc = "use Von Neumann data into both Entropy shifter and Statistical Checker."]
@@ -82,6 +84,7 @@ impl Trng0ConfigOpt {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0ConfigOpt {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -126,6 +129,7 @@ impl Trng0EcoRev {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0EcoRev {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -170,6 +174,7 @@ impl Trng0Era {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Era {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -214,6 +219,7 @@ impl Trng0IntgOpt {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0IntgOpt {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -258,6 +264,7 @@ impl Trng0MajRev {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0MajRev {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -302,6 +309,7 @@ impl Trng0MinRev {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0MinRev {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {

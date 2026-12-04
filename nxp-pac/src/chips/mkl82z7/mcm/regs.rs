@@ -46,6 +46,7 @@ impl Default for Cpo {
         Cpo(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Cpo {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Cpo")
@@ -175,6 +176,7 @@ impl Default for Placr {
         Placr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Placr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Placr")
@@ -230,6 +232,7 @@ impl Default for Plamc {
         Plamc(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Plamc {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Plamc").field("amc", &self.amc()).finish()
@@ -265,6 +268,7 @@ impl Default for Plasc {
         Plasc(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Plasc {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Plasc").field("asc", &self.asc()).finish()

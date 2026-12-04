@@ -46,6 +46,7 @@ impl Default for Filt {
         Filt(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Filt {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Filt")
@@ -95,6 +96,7 @@ impl Default for Me {
         Me(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Me {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Me")
@@ -154,6 +156,7 @@ impl Default for Mf5 {
         Mf5(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Mf5 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Mf5")
@@ -213,6 +216,7 @@ impl Default for Pe {
         Pe(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pe {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pe")
@@ -264,6 +268,7 @@ impl Default for Pf {
         Pf(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pf {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pf")

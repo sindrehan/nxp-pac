@@ -70,6 +70,7 @@ impl Default for Sc {
         Sc(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Sc {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Sc")
@@ -131,6 +132,7 @@ impl Default for Trm {
         Trm(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trm {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trm")

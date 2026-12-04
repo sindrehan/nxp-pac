@@ -166,6 +166,7 @@ impl Default for Ctar {
         Ctar(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ctar {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ctar")
@@ -255,6 +256,7 @@ impl Default for CtarSlave {
         CtarSlave(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for CtarSlave {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("CtarSlave")
@@ -480,6 +482,7 @@ impl Default for Mcr {
         Mcr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Mcr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Mcr")
@@ -551,6 +554,7 @@ impl Default for Popr {
         Popr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Popr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Popr")
@@ -648,6 +652,7 @@ impl Default for Pushr {
         Pushr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pushr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pushr")
@@ -699,6 +704,7 @@ impl Default for PushrSlave {
         PushrSlave(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for PushrSlave {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("PushrSlave")
@@ -820,6 +826,7 @@ impl Default for Rser {
         Rser(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Rser {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Rser")
@@ -875,6 +882,7 @@ impl Default for Rxfr {
         Rxfr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Rxfr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Rxfr")
@@ -1032,6 +1040,7 @@ impl Default for Sr {
         Sr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Sr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Sr")
@@ -1093,6 +1102,7 @@ impl Default for Tcr {
         Tcr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Tcr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Tcr")
@@ -1142,6 +1152,7 @@ impl Default for Txfr {
         Txfr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Txfr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Txfr")

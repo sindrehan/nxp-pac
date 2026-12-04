@@ -22,6 +22,7 @@ impl Default for Cnt {
         Cnt(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Cnt {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Cnt").field("count", &self.count()).finish()
@@ -77,6 +78,7 @@ impl Default for Combine {
         Combine(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Combine {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Combine")
@@ -248,6 +250,7 @@ impl Default for Conf {
         Conf(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Conf {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Conf")
@@ -381,6 +384,7 @@ impl Default for Csc {
         Csc(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Csc {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Csc")
@@ -434,6 +438,7 @@ impl Default for Cv {
         Cv(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Cv {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Cv").field("val", &self.val()).finish()
@@ -529,6 +534,7 @@ impl Default for Filter {
         Filter(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Filter {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Filter")
@@ -580,6 +586,7 @@ impl Default for Mod {
         Mod(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Mod {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Mod").field("mod_", &self.mod_()).finish()
@@ -619,6 +626,7 @@ impl Default for Pol {
         Pol(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pol {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pol")
@@ -730,6 +738,7 @@ impl Default for Sc {
         Sc(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Sc {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Sc")
@@ -797,6 +806,7 @@ impl Default for Status {
         Status(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Status {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Status")

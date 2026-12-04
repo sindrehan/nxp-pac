@@ -82,6 +82,7 @@ impl Default for Cr {
         Cr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Cr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Cr")
@@ -133,6 +134,7 @@ impl Default for Div {
         Div(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Div {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Div").field("erps", &self.erps()).finish()

@@ -34,6 +34,7 @@ impl Default for Ltc0Aadsz {
         Ltc0Aadsz(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Aadsz {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Aadsz")
@@ -161,6 +162,7 @@ impl Default for Ltc0Chavid {
         Ltc0Chavid(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Chavid {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Chavid")
@@ -264,6 +266,7 @@ impl Default for Ltc0Com {
         Ltc0Com(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Com {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Com")
@@ -457,6 +460,7 @@ impl Default for Ltc0Ctl {
         Ltc0Ctl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Ctl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Ctl")
@@ -522,6 +526,7 @@ impl Default for Ltc0Ctx0 {
         Ltc0Ctx0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Ctx0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Ctx0")
@@ -559,6 +564,7 @@ impl Default for Ltc0Ctx1 {
         Ltc0Ctx1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Ctx1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Ctx1")
@@ -596,6 +602,7 @@ impl Default for Ltc0Ctx10 {
         Ltc0Ctx10(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Ctx10 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Ctx10")
@@ -633,6 +640,7 @@ impl Default for Ltc0Ctx11 {
         Ltc0Ctx11(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Ctx11 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Ctx11")
@@ -670,6 +678,7 @@ impl Default for Ltc0Ctx12 {
         Ltc0Ctx12(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Ctx12 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Ctx12")
@@ -707,6 +716,7 @@ impl Default for Ltc0Ctx13 {
         Ltc0Ctx13(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Ctx13 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Ctx13")
@@ -744,6 +754,7 @@ impl Default for Ltc0Ctx14 {
         Ltc0Ctx14(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Ctx14 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Ctx14")
@@ -781,6 +792,7 @@ impl Default for Ltc0Ctx15 {
         Ltc0Ctx15(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Ctx15 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Ctx15")
@@ -818,6 +830,7 @@ impl Default for Ltc0Ctx2 {
         Ltc0Ctx2(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Ctx2 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Ctx2")
@@ -855,6 +868,7 @@ impl Default for Ltc0Ctx3 {
         Ltc0Ctx3(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Ctx3 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Ctx3")
@@ -892,6 +906,7 @@ impl Default for Ltc0Ctx4 {
         Ltc0Ctx4(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Ctx4 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Ctx4")
@@ -929,6 +944,7 @@ impl Default for Ltc0Ctx5 {
         Ltc0Ctx5(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Ctx5 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Ctx5")
@@ -966,6 +982,7 @@ impl Default for Ltc0Ctx6 {
         Ltc0Ctx6(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Ctx6 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Ctx6")
@@ -1003,6 +1020,7 @@ impl Default for Ltc0Ctx7 {
         Ltc0Ctx7(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Ctx7 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Ctx7")
@@ -1040,6 +1058,7 @@ impl Default for Ltc0Ctx8 {
         Ltc0Ctx8(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Ctx8 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Ctx8")
@@ -1077,6 +1096,7 @@ impl Default for Ltc0Ctx9 {
         Ltc0Ctx9(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Ctx9 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Ctx9")
@@ -1234,6 +1254,7 @@ impl Default for Ltc0Cw {
         Ltc0Cw(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Cw {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Cw")
@@ -1295,6 +1316,7 @@ impl Default for Ltc0Dpams {
         Ltc0Dpams(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Dpams {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Dpams")
@@ -1332,6 +1354,7 @@ impl Default for Ltc0Ds {
         Ltc0Ds(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Ds {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Ds").field("ds", &self.ds()).finish()
@@ -1379,6 +1402,7 @@ impl Default for Ltc0Esta {
         Ltc0Esta(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Esta {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Esta")
@@ -1458,6 +1482,7 @@ impl Default for Ltc0Fifosta {
         Ltc0Fifosta(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Fifosta {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Fifosta")
@@ -1505,6 +1530,7 @@ impl Default for Ltc0Icvs {
         Ltc0Icvs(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Icvs {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Icvs")
@@ -1542,6 +1568,7 @@ impl Default for Ltc0Ififo {
         Ltc0Ififo(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Ififo {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Ififo")
@@ -1591,6 +1618,7 @@ impl Default for Ltc0Ivsz {
         Ltc0Ivsz(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Ivsz {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Ivsz")
@@ -1634,6 +1662,7 @@ impl Default for Ltc0Key0 {
         Ltc0Key0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Key0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Key0")
@@ -1671,6 +1700,7 @@ impl Default for Ltc0Key1 {
         Ltc0Key1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Key1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Key1")
@@ -1708,6 +1738,7 @@ impl Default for Ltc0Key2 {
         Ltc0Key2(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Key2 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Key2")
@@ -1745,6 +1776,7 @@ impl Default for Ltc0Key3 {
         Ltc0Key3(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Key3 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Key3")
@@ -1782,6 +1814,7 @@ impl Default for Ltc0Key4 {
         Ltc0Key4(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Key4 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Key4")
@@ -1819,6 +1852,7 @@ impl Default for Ltc0Key5 {
         Ltc0Key5(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Key5 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Key5")
@@ -1856,6 +1890,7 @@ impl Default for Ltc0Key6 {
         Ltc0Key6(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Key6 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Key6")
@@ -1893,6 +1928,7 @@ impl Default for Ltc0Key7 {
         Ltc0Key7(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Key7 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Key7")
@@ -1930,6 +1966,7 @@ impl Default for Ltc0Ks {
         Ltc0Ks(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Ks {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Ks").field("ks", &self.ks()).finish()
@@ -2013,6 +2050,7 @@ impl Default for Ltc0Md {
         Ltc0Md(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Md {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Md")
@@ -2086,6 +2124,7 @@ impl Default for Ltc0Mdpk {
         Ltc0Mdpk(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Mdpk {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Mdpk")
@@ -2131,6 +2170,7 @@ impl Default for Ltc0Ofifo {
         Ltc0Ofifo(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Ofifo {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Ofifo")
@@ -2168,6 +2208,7 @@ impl Default for Ltc0Pka00 {
         Ltc0Pka00(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka00 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka00")
@@ -2205,6 +2246,7 @@ impl Default for Ltc0Pka01 {
         Ltc0Pka01(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka01 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka01")
@@ -2242,6 +2284,7 @@ impl Default for Ltc0Pka010 {
         Ltc0Pka010(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka010 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka010")
@@ -2279,6 +2322,7 @@ impl Default for Ltc0Pka011 {
         Ltc0Pka011(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka011 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka011")
@@ -2316,6 +2360,7 @@ impl Default for Ltc0Pka012 {
         Ltc0Pka012(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka012 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka012")
@@ -2353,6 +2398,7 @@ impl Default for Ltc0Pka013 {
         Ltc0Pka013(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka013 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka013")
@@ -2390,6 +2436,7 @@ impl Default for Ltc0Pka014 {
         Ltc0Pka014(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka014 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka014")
@@ -2427,6 +2474,7 @@ impl Default for Ltc0Pka015 {
         Ltc0Pka015(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka015 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka015")
@@ -2464,6 +2512,7 @@ impl Default for Ltc0Pka02 {
         Ltc0Pka02(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka02 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka02")
@@ -2501,6 +2550,7 @@ impl Default for Ltc0Pka03 {
         Ltc0Pka03(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka03 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka03")
@@ -2538,6 +2588,7 @@ impl Default for Ltc0Pka04 {
         Ltc0Pka04(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka04 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka04")
@@ -2575,6 +2626,7 @@ impl Default for Ltc0Pka05 {
         Ltc0Pka05(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka05 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka05")
@@ -2612,6 +2664,7 @@ impl Default for Ltc0Pka06 {
         Ltc0Pka06(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka06 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka06")
@@ -2649,6 +2702,7 @@ impl Default for Ltc0Pka07 {
         Ltc0Pka07(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka07 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka07")
@@ -2686,6 +2740,7 @@ impl Default for Ltc0Pka08 {
         Ltc0Pka08(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka08 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka08")
@@ -2723,6 +2778,7 @@ impl Default for Ltc0Pka09 {
         Ltc0Pka09(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka09 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka09")
@@ -2760,6 +2816,7 @@ impl Default for Ltc0Pka10 {
         Ltc0Pka10(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka10 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka10")
@@ -2797,6 +2854,7 @@ impl Default for Ltc0Pka11 {
         Ltc0Pka11(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka11 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka11")
@@ -2834,6 +2892,7 @@ impl Default for Ltc0Pka110 {
         Ltc0Pka110(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka110 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka110")
@@ -2871,6 +2930,7 @@ impl Default for Ltc0Pka111 {
         Ltc0Pka111(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka111 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka111")
@@ -2908,6 +2968,7 @@ impl Default for Ltc0Pka112 {
         Ltc0Pka112(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka112 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka112")
@@ -2945,6 +3006,7 @@ impl Default for Ltc0Pka113 {
         Ltc0Pka113(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka113 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka113")
@@ -2982,6 +3044,7 @@ impl Default for Ltc0Pka114 {
         Ltc0Pka114(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka114 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka114")
@@ -3019,6 +3082,7 @@ impl Default for Ltc0Pka115 {
         Ltc0Pka115(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka115 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka115")
@@ -3056,6 +3120,7 @@ impl Default for Ltc0Pka12 {
         Ltc0Pka12(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka12 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka12")
@@ -3093,6 +3158,7 @@ impl Default for Ltc0Pka13 {
         Ltc0Pka13(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka13 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka13")
@@ -3130,6 +3196,7 @@ impl Default for Ltc0Pka14 {
         Ltc0Pka14(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka14 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka14")
@@ -3167,6 +3234,7 @@ impl Default for Ltc0Pka15 {
         Ltc0Pka15(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka15 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka15")
@@ -3204,6 +3272,7 @@ impl Default for Ltc0Pka16 {
         Ltc0Pka16(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka16 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka16")
@@ -3241,6 +3310,7 @@ impl Default for Ltc0Pka17 {
         Ltc0Pka17(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka17 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka17")
@@ -3278,6 +3348,7 @@ impl Default for Ltc0Pka18 {
         Ltc0Pka18(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka18 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka18")
@@ -3315,6 +3386,7 @@ impl Default for Ltc0Pka19 {
         Ltc0Pka19(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka19 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka19")
@@ -3352,6 +3424,7 @@ impl Default for Ltc0Pka20 {
         Ltc0Pka20(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka20 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka20")
@@ -3389,6 +3462,7 @@ impl Default for Ltc0Pka21 {
         Ltc0Pka21(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka21 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka21")
@@ -3426,6 +3500,7 @@ impl Default for Ltc0Pka210 {
         Ltc0Pka210(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka210 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka210")
@@ -3463,6 +3538,7 @@ impl Default for Ltc0Pka211 {
         Ltc0Pka211(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka211 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka211")
@@ -3500,6 +3576,7 @@ impl Default for Ltc0Pka212 {
         Ltc0Pka212(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka212 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka212")
@@ -3537,6 +3614,7 @@ impl Default for Ltc0Pka213 {
         Ltc0Pka213(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka213 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka213")
@@ -3574,6 +3652,7 @@ impl Default for Ltc0Pka214 {
         Ltc0Pka214(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka214 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka214")
@@ -3611,6 +3690,7 @@ impl Default for Ltc0Pka215 {
         Ltc0Pka215(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka215 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka215")
@@ -3648,6 +3728,7 @@ impl Default for Ltc0Pka22 {
         Ltc0Pka22(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka22 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka22")
@@ -3685,6 +3766,7 @@ impl Default for Ltc0Pka23 {
         Ltc0Pka23(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka23 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka23")
@@ -3722,6 +3804,7 @@ impl Default for Ltc0Pka24 {
         Ltc0Pka24(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka24 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka24")
@@ -3759,6 +3842,7 @@ impl Default for Ltc0Pka25 {
         Ltc0Pka25(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka25 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka25")
@@ -3796,6 +3880,7 @@ impl Default for Ltc0Pka26 {
         Ltc0Pka26(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka26 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka26")
@@ -3833,6 +3918,7 @@ impl Default for Ltc0Pka27 {
         Ltc0Pka27(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka27 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka27")
@@ -3870,6 +3956,7 @@ impl Default for Ltc0Pka28 {
         Ltc0Pka28(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka28 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka28")
@@ -3907,6 +3994,7 @@ impl Default for Ltc0Pka29 {
         Ltc0Pka29(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka29 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka29")
@@ -3944,6 +4032,7 @@ impl Default for Ltc0Pka30 {
         Ltc0Pka30(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka30 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka30")
@@ -3981,6 +4070,7 @@ impl Default for Ltc0Pka31 {
         Ltc0Pka31(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka31 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka31")
@@ -4018,6 +4108,7 @@ impl Default for Ltc0Pka310 {
         Ltc0Pka310(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka310 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka310")
@@ -4055,6 +4146,7 @@ impl Default for Ltc0Pka311 {
         Ltc0Pka311(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka311 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka311")
@@ -4092,6 +4184,7 @@ impl Default for Ltc0Pka312 {
         Ltc0Pka312(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka312 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka312")
@@ -4129,6 +4222,7 @@ impl Default for Ltc0Pka313 {
         Ltc0Pka313(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka313 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka313")
@@ -4166,6 +4260,7 @@ impl Default for Ltc0Pka314 {
         Ltc0Pka314(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka314 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka314")
@@ -4203,6 +4298,7 @@ impl Default for Ltc0Pka315 {
         Ltc0Pka315(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka315 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka315")
@@ -4240,6 +4336,7 @@ impl Default for Ltc0Pka32 {
         Ltc0Pka32(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka32 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka32")
@@ -4277,6 +4374,7 @@ impl Default for Ltc0Pka33 {
         Ltc0Pka33(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka33 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka33")
@@ -4314,6 +4412,7 @@ impl Default for Ltc0Pka34 {
         Ltc0Pka34(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka34 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka34")
@@ -4351,6 +4450,7 @@ impl Default for Ltc0Pka35 {
         Ltc0Pka35(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka35 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka35")
@@ -4388,6 +4488,7 @@ impl Default for Ltc0Pka36 {
         Ltc0Pka36(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka36 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka36")
@@ -4425,6 +4526,7 @@ impl Default for Ltc0Pka37 {
         Ltc0Pka37(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka37 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka37")
@@ -4462,6 +4564,7 @@ impl Default for Ltc0Pka38 {
         Ltc0Pka38(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka38 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka38")
@@ -4499,6 +4602,7 @@ impl Default for Ltc0Pka39 {
         Ltc0Pka39(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pka39 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pka39")
@@ -4536,6 +4640,7 @@ impl Default for Ltc0Pkasz {
         Ltc0Pkasz(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkasz {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkasz")
@@ -4573,6 +4678,7 @@ impl Default for Ltc0Pkb00 {
         Ltc0Pkb00(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb00 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb00")
@@ -4610,6 +4716,7 @@ impl Default for Ltc0Pkb01 {
         Ltc0Pkb01(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb01 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb01")
@@ -4647,6 +4754,7 @@ impl Default for Ltc0Pkb010 {
         Ltc0Pkb010(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb010 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb010")
@@ -4684,6 +4792,7 @@ impl Default for Ltc0Pkb011 {
         Ltc0Pkb011(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb011 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb011")
@@ -4721,6 +4830,7 @@ impl Default for Ltc0Pkb012 {
         Ltc0Pkb012(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb012 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb012")
@@ -4758,6 +4868,7 @@ impl Default for Ltc0Pkb013 {
         Ltc0Pkb013(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb013 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb013")
@@ -4795,6 +4906,7 @@ impl Default for Ltc0Pkb014 {
         Ltc0Pkb014(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb014 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb014")
@@ -4832,6 +4944,7 @@ impl Default for Ltc0Pkb015 {
         Ltc0Pkb015(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb015 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb015")
@@ -4869,6 +4982,7 @@ impl Default for Ltc0Pkb02 {
         Ltc0Pkb02(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb02 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb02")
@@ -4906,6 +5020,7 @@ impl Default for Ltc0Pkb03 {
         Ltc0Pkb03(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb03 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb03")
@@ -4943,6 +5058,7 @@ impl Default for Ltc0Pkb04 {
         Ltc0Pkb04(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb04 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb04")
@@ -4980,6 +5096,7 @@ impl Default for Ltc0Pkb05 {
         Ltc0Pkb05(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb05 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb05")
@@ -5017,6 +5134,7 @@ impl Default for Ltc0Pkb06 {
         Ltc0Pkb06(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb06 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb06")
@@ -5054,6 +5172,7 @@ impl Default for Ltc0Pkb07 {
         Ltc0Pkb07(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb07 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb07")
@@ -5091,6 +5210,7 @@ impl Default for Ltc0Pkb08 {
         Ltc0Pkb08(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb08 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb08")
@@ -5128,6 +5248,7 @@ impl Default for Ltc0Pkb09 {
         Ltc0Pkb09(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb09 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb09")
@@ -5165,6 +5286,7 @@ impl Default for Ltc0Pkb10 {
         Ltc0Pkb10(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb10 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb10")
@@ -5202,6 +5324,7 @@ impl Default for Ltc0Pkb11 {
         Ltc0Pkb11(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb11 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb11")
@@ -5239,6 +5362,7 @@ impl Default for Ltc0Pkb110 {
         Ltc0Pkb110(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb110 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb110")
@@ -5276,6 +5400,7 @@ impl Default for Ltc0Pkb111 {
         Ltc0Pkb111(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb111 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb111")
@@ -5313,6 +5438,7 @@ impl Default for Ltc0Pkb112 {
         Ltc0Pkb112(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb112 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb112")
@@ -5350,6 +5476,7 @@ impl Default for Ltc0Pkb113 {
         Ltc0Pkb113(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb113 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb113")
@@ -5387,6 +5514,7 @@ impl Default for Ltc0Pkb114 {
         Ltc0Pkb114(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb114 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb114")
@@ -5424,6 +5552,7 @@ impl Default for Ltc0Pkb115 {
         Ltc0Pkb115(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb115 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb115")
@@ -5461,6 +5590,7 @@ impl Default for Ltc0Pkb12 {
         Ltc0Pkb12(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb12 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb12")
@@ -5498,6 +5628,7 @@ impl Default for Ltc0Pkb13 {
         Ltc0Pkb13(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb13 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb13")
@@ -5535,6 +5666,7 @@ impl Default for Ltc0Pkb14 {
         Ltc0Pkb14(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb14 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb14")
@@ -5572,6 +5704,7 @@ impl Default for Ltc0Pkb15 {
         Ltc0Pkb15(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb15 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb15")
@@ -5609,6 +5742,7 @@ impl Default for Ltc0Pkb16 {
         Ltc0Pkb16(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb16 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb16")
@@ -5646,6 +5780,7 @@ impl Default for Ltc0Pkb17 {
         Ltc0Pkb17(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb17 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb17")
@@ -5683,6 +5818,7 @@ impl Default for Ltc0Pkb18 {
         Ltc0Pkb18(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb18 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb18")
@@ -5720,6 +5856,7 @@ impl Default for Ltc0Pkb19 {
         Ltc0Pkb19(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb19 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb19")
@@ -5757,6 +5894,7 @@ impl Default for Ltc0Pkb20 {
         Ltc0Pkb20(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb20 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb20")
@@ -5794,6 +5932,7 @@ impl Default for Ltc0Pkb21 {
         Ltc0Pkb21(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb21 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb21")
@@ -5831,6 +5970,7 @@ impl Default for Ltc0Pkb210 {
         Ltc0Pkb210(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb210 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb210")
@@ -5868,6 +6008,7 @@ impl Default for Ltc0Pkb211 {
         Ltc0Pkb211(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb211 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb211")
@@ -5905,6 +6046,7 @@ impl Default for Ltc0Pkb212 {
         Ltc0Pkb212(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb212 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb212")
@@ -5942,6 +6084,7 @@ impl Default for Ltc0Pkb213 {
         Ltc0Pkb213(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb213 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb213")
@@ -5979,6 +6122,7 @@ impl Default for Ltc0Pkb214 {
         Ltc0Pkb214(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb214 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb214")
@@ -6016,6 +6160,7 @@ impl Default for Ltc0Pkb215 {
         Ltc0Pkb215(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb215 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb215")
@@ -6053,6 +6198,7 @@ impl Default for Ltc0Pkb22 {
         Ltc0Pkb22(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb22 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb22")
@@ -6090,6 +6236,7 @@ impl Default for Ltc0Pkb23 {
         Ltc0Pkb23(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb23 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb23")
@@ -6127,6 +6274,7 @@ impl Default for Ltc0Pkb24 {
         Ltc0Pkb24(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb24 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb24")
@@ -6164,6 +6312,7 @@ impl Default for Ltc0Pkb25 {
         Ltc0Pkb25(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb25 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb25")
@@ -6201,6 +6350,7 @@ impl Default for Ltc0Pkb26 {
         Ltc0Pkb26(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb26 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb26")
@@ -6238,6 +6388,7 @@ impl Default for Ltc0Pkb27 {
         Ltc0Pkb27(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb27 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb27")
@@ -6275,6 +6426,7 @@ impl Default for Ltc0Pkb28 {
         Ltc0Pkb28(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb28 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb28")
@@ -6312,6 +6464,7 @@ impl Default for Ltc0Pkb29 {
         Ltc0Pkb29(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb29 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb29")
@@ -6349,6 +6502,7 @@ impl Default for Ltc0Pkb30 {
         Ltc0Pkb30(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb30 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb30")
@@ -6386,6 +6540,7 @@ impl Default for Ltc0Pkb31 {
         Ltc0Pkb31(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb31 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb31")
@@ -6423,6 +6578,7 @@ impl Default for Ltc0Pkb310 {
         Ltc0Pkb310(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb310 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb310")
@@ -6460,6 +6616,7 @@ impl Default for Ltc0Pkb311 {
         Ltc0Pkb311(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb311 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb311")
@@ -6497,6 +6654,7 @@ impl Default for Ltc0Pkb312 {
         Ltc0Pkb312(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb312 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb312")
@@ -6534,6 +6692,7 @@ impl Default for Ltc0Pkb313 {
         Ltc0Pkb313(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb313 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb313")
@@ -6571,6 +6730,7 @@ impl Default for Ltc0Pkb314 {
         Ltc0Pkb314(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb314 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb314")
@@ -6608,6 +6768,7 @@ impl Default for Ltc0Pkb315 {
         Ltc0Pkb315(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb315 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb315")
@@ -6645,6 +6806,7 @@ impl Default for Ltc0Pkb32 {
         Ltc0Pkb32(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb32 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb32")
@@ -6682,6 +6844,7 @@ impl Default for Ltc0Pkb33 {
         Ltc0Pkb33(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb33 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb33")
@@ -6719,6 +6882,7 @@ impl Default for Ltc0Pkb34 {
         Ltc0Pkb34(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb34 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb34")
@@ -6756,6 +6920,7 @@ impl Default for Ltc0Pkb35 {
         Ltc0Pkb35(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb35 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb35")
@@ -6793,6 +6958,7 @@ impl Default for Ltc0Pkb36 {
         Ltc0Pkb36(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb36 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb36")
@@ -6830,6 +6996,7 @@ impl Default for Ltc0Pkb37 {
         Ltc0Pkb37(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb37 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb37")
@@ -6867,6 +7034,7 @@ impl Default for Ltc0Pkb38 {
         Ltc0Pkb38(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb38 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb38")
@@ -6904,6 +7072,7 @@ impl Default for Ltc0Pkb39 {
         Ltc0Pkb39(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkb39 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkb39")
@@ -6941,6 +7110,7 @@ impl Default for Ltc0Pkbsz {
         Ltc0Pkbsz(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkbsz {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkbsz")
@@ -6978,6 +7148,7 @@ impl Default for Ltc0Pke00 {
         Ltc0Pke00(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke00 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke00")
@@ -7015,6 +7186,7 @@ impl Default for Ltc0Pke01 {
         Ltc0Pke01(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke01 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke01")
@@ -7052,6 +7224,7 @@ impl Default for Ltc0Pke010 {
         Ltc0Pke010(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke010 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke010")
@@ -7089,6 +7262,7 @@ impl Default for Ltc0Pke011 {
         Ltc0Pke011(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke011 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke011")
@@ -7126,6 +7300,7 @@ impl Default for Ltc0Pke012 {
         Ltc0Pke012(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke012 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke012")
@@ -7163,6 +7338,7 @@ impl Default for Ltc0Pke013 {
         Ltc0Pke013(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke013 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke013")
@@ -7200,6 +7376,7 @@ impl Default for Ltc0Pke014 {
         Ltc0Pke014(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke014 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke014")
@@ -7237,6 +7414,7 @@ impl Default for Ltc0Pke015 {
         Ltc0Pke015(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke015 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke015")
@@ -7274,6 +7452,7 @@ impl Default for Ltc0Pke02 {
         Ltc0Pke02(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke02 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke02")
@@ -7311,6 +7490,7 @@ impl Default for Ltc0Pke03 {
         Ltc0Pke03(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke03 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke03")
@@ -7348,6 +7528,7 @@ impl Default for Ltc0Pke04 {
         Ltc0Pke04(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke04 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke04")
@@ -7385,6 +7566,7 @@ impl Default for Ltc0Pke05 {
         Ltc0Pke05(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke05 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke05")
@@ -7422,6 +7604,7 @@ impl Default for Ltc0Pke06 {
         Ltc0Pke06(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke06 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke06")
@@ -7459,6 +7642,7 @@ impl Default for Ltc0Pke07 {
         Ltc0Pke07(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke07 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke07")
@@ -7496,6 +7680,7 @@ impl Default for Ltc0Pke08 {
         Ltc0Pke08(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke08 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke08")
@@ -7533,6 +7718,7 @@ impl Default for Ltc0Pke09 {
         Ltc0Pke09(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke09 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke09")
@@ -7570,6 +7756,7 @@ impl Default for Ltc0Pke10 {
         Ltc0Pke10(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke10 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke10")
@@ -7607,6 +7794,7 @@ impl Default for Ltc0Pke11 {
         Ltc0Pke11(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke11 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke11")
@@ -7644,6 +7832,7 @@ impl Default for Ltc0Pke110 {
         Ltc0Pke110(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke110 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke110")
@@ -7681,6 +7870,7 @@ impl Default for Ltc0Pke111 {
         Ltc0Pke111(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke111 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke111")
@@ -7718,6 +7908,7 @@ impl Default for Ltc0Pke112 {
         Ltc0Pke112(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke112 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke112")
@@ -7755,6 +7946,7 @@ impl Default for Ltc0Pke113 {
         Ltc0Pke113(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke113 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke113")
@@ -7792,6 +7984,7 @@ impl Default for Ltc0Pke114 {
         Ltc0Pke114(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke114 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke114")
@@ -7829,6 +8022,7 @@ impl Default for Ltc0Pke115 {
         Ltc0Pke115(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke115 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke115")
@@ -7866,6 +8060,7 @@ impl Default for Ltc0Pke12 {
         Ltc0Pke12(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke12 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke12")
@@ -7903,6 +8098,7 @@ impl Default for Ltc0Pke13 {
         Ltc0Pke13(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke13 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke13")
@@ -7940,6 +8136,7 @@ impl Default for Ltc0Pke14 {
         Ltc0Pke14(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke14 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke14")
@@ -7977,6 +8174,7 @@ impl Default for Ltc0Pke15 {
         Ltc0Pke15(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke15 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke15")
@@ -8014,6 +8212,7 @@ impl Default for Ltc0Pke16 {
         Ltc0Pke16(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke16 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke16")
@@ -8051,6 +8250,7 @@ impl Default for Ltc0Pke17 {
         Ltc0Pke17(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke17 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke17")
@@ -8088,6 +8288,7 @@ impl Default for Ltc0Pke18 {
         Ltc0Pke18(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke18 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke18")
@@ -8125,6 +8326,7 @@ impl Default for Ltc0Pke19 {
         Ltc0Pke19(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke19 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke19")
@@ -8162,6 +8364,7 @@ impl Default for Ltc0Pke20 {
         Ltc0Pke20(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke20 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke20")
@@ -8199,6 +8402,7 @@ impl Default for Ltc0Pke21 {
         Ltc0Pke21(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke21 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke21")
@@ -8236,6 +8440,7 @@ impl Default for Ltc0Pke210 {
         Ltc0Pke210(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke210 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke210")
@@ -8273,6 +8478,7 @@ impl Default for Ltc0Pke211 {
         Ltc0Pke211(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke211 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke211")
@@ -8310,6 +8516,7 @@ impl Default for Ltc0Pke212 {
         Ltc0Pke212(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke212 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke212")
@@ -8347,6 +8554,7 @@ impl Default for Ltc0Pke213 {
         Ltc0Pke213(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke213 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke213")
@@ -8384,6 +8592,7 @@ impl Default for Ltc0Pke214 {
         Ltc0Pke214(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke214 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke214")
@@ -8421,6 +8630,7 @@ impl Default for Ltc0Pke215 {
         Ltc0Pke215(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke215 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke215")
@@ -8458,6 +8668,7 @@ impl Default for Ltc0Pke22 {
         Ltc0Pke22(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke22 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke22")
@@ -8495,6 +8706,7 @@ impl Default for Ltc0Pke23 {
         Ltc0Pke23(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke23 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke23")
@@ -8532,6 +8744,7 @@ impl Default for Ltc0Pke24 {
         Ltc0Pke24(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke24 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke24")
@@ -8569,6 +8782,7 @@ impl Default for Ltc0Pke25 {
         Ltc0Pke25(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke25 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke25")
@@ -8606,6 +8820,7 @@ impl Default for Ltc0Pke26 {
         Ltc0Pke26(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke26 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke26")
@@ -8643,6 +8858,7 @@ impl Default for Ltc0Pke27 {
         Ltc0Pke27(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke27 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke27")
@@ -8680,6 +8896,7 @@ impl Default for Ltc0Pke28 {
         Ltc0Pke28(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke28 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke28")
@@ -8717,6 +8934,7 @@ impl Default for Ltc0Pke29 {
         Ltc0Pke29(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke29 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke29")
@@ -8754,6 +8972,7 @@ impl Default for Ltc0Pke30 {
         Ltc0Pke30(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke30 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke30")
@@ -8791,6 +9010,7 @@ impl Default for Ltc0Pke31 {
         Ltc0Pke31(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke31 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke31")
@@ -8828,6 +9048,7 @@ impl Default for Ltc0Pke310 {
         Ltc0Pke310(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke310 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke310")
@@ -8865,6 +9086,7 @@ impl Default for Ltc0Pke311 {
         Ltc0Pke311(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke311 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke311")
@@ -8902,6 +9124,7 @@ impl Default for Ltc0Pke312 {
         Ltc0Pke312(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke312 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke312")
@@ -8939,6 +9162,7 @@ impl Default for Ltc0Pke313 {
         Ltc0Pke313(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke313 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke313")
@@ -8976,6 +9200,7 @@ impl Default for Ltc0Pke314 {
         Ltc0Pke314(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke314 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke314")
@@ -9013,6 +9238,7 @@ impl Default for Ltc0Pke315 {
         Ltc0Pke315(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke315 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke315")
@@ -9050,6 +9276,7 @@ impl Default for Ltc0Pke32 {
         Ltc0Pke32(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke32 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke32")
@@ -9087,6 +9314,7 @@ impl Default for Ltc0Pke33 {
         Ltc0Pke33(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke33 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke33")
@@ -9124,6 +9352,7 @@ impl Default for Ltc0Pke34 {
         Ltc0Pke34(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke34 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke34")
@@ -9161,6 +9390,7 @@ impl Default for Ltc0Pke35 {
         Ltc0Pke35(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke35 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke35")
@@ -9198,6 +9428,7 @@ impl Default for Ltc0Pke36 {
         Ltc0Pke36(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke36 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke36")
@@ -9235,6 +9466,7 @@ impl Default for Ltc0Pke37 {
         Ltc0Pke37(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke37 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke37")
@@ -9272,6 +9504,7 @@ impl Default for Ltc0Pke38 {
         Ltc0Pke38(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke38 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke38")
@@ -9309,6 +9542,7 @@ impl Default for Ltc0Pke39 {
         Ltc0Pke39(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pke39 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pke39")
@@ -9346,6 +9580,7 @@ impl Default for Ltc0Pkesz {
         Ltc0Pkesz(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkesz {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkesz")
@@ -9383,6 +9618,7 @@ impl Default for Ltc0Pkn00 {
         Ltc0Pkn00(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn00 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn00")
@@ -9420,6 +9656,7 @@ impl Default for Ltc0Pkn01 {
         Ltc0Pkn01(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn01 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn01")
@@ -9457,6 +9694,7 @@ impl Default for Ltc0Pkn010 {
         Ltc0Pkn010(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn010 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn010")
@@ -9494,6 +9732,7 @@ impl Default for Ltc0Pkn011 {
         Ltc0Pkn011(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn011 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn011")
@@ -9531,6 +9770,7 @@ impl Default for Ltc0Pkn012 {
         Ltc0Pkn012(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn012 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn012")
@@ -9568,6 +9808,7 @@ impl Default for Ltc0Pkn013 {
         Ltc0Pkn013(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn013 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn013")
@@ -9605,6 +9846,7 @@ impl Default for Ltc0Pkn014 {
         Ltc0Pkn014(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn014 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn014")
@@ -9642,6 +9884,7 @@ impl Default for Ltc0Pkn015 {
         Ltc0Pkn015(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn015 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn015")
@@ -9679,6 +9922,7 @@ impl Default for Ltc0Pkn02 {
         Ltc0Pkn02(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn02 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn02")
@@ -9716,6 +9960,7 @@ impl Default for Ltc0Pkn03 {
         Ltc0Pkn03(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn03 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn03")
@@ -9753,6 +9998,7 @@ impl Default for Ltc0Pkn04 {
         Ltc0Pkn04(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn04 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn04")
@@ -9790,6 +10036,7 @@ impl Default for Ltc0Pkn05 {
         Ltc0Pkn05(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn05 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn05")
@@ -9827,6 +10074,7 @@ impl Default for Ltc0Pkn06 {
         Ltc0Pkn06(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn06 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn06")
@@ -9864,6 +10112,7 @@ impl Default for Ltc0Pkn07 {
         Ltc0Pkn07(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn07 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn07")
@@ -9901,6 +10150,7 @@ impl Default for Ltc0Pkn08 {
         Ltc0Pkn08(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn08 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn08")
@@ -9938,6 +10188,7 @@ impl Default for Ltc0Pkn09 {
         Ltc0Pkn09(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn09 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn09")
@@ -9975,6 +10226,7 @@ impl Default for Ltc0Pkn10 {
         Ltc0Pkn10(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn10 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn10")
@@ -10012,6 +10264,7 @@ impl Default for Ltc0Pkn11 {
         Ltc0Pkn11(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn11 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn11")
@@ -10049,6 +10302,7 @@ impl Default for Ltc0Pkn110 {
         Ltc0Pkn110(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn110 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn110")
@@ -10086,6 +10340,7 @@ impl Default for Ltc0Pkn111 {
         Ltc0Pkn111(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn111 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn111")
@@ -10123,6 +10378,7 @@ impl Default for Ltc0Pkn112 {
         Ltc0Pkn112(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn112 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn112")
@@ -10160,6 +10416,7 @@ impl Default for Ltc0Pkn113 {
         Ltc0Pkn113(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn113 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn113")
@@ -10197,6 +10454,7 @@ impl Default for Ltc0Pkn114 {
         Ltc0Pkn114(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn114 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn114")
@@ -10234,6 +10492,7 @@ impl Default for Ltc0Pkn115 {
         Ltc0Pkn115(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn115 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn115")
@@ -10271,6 +10530,7 @@ impl Default for Ltc0Pkn12 {
         Ltc0Pkn12(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn12 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn12")
@@ -10308,6 +10568,7 @@ impl Default for Ltc0Pkn13 {
         Ltc0Pkn13(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn13 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn13")
@@ -10345,6 +10606,7 @@ impl Default for Ltc0Pkn14 {
         Ltc0Pkn14(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn14 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn14")
@@ -10382,6 +10644,7 @@ impl Default for Ltc0Pkn15 {
         Ltc0Pkn15(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn15 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn15")
@@ -10419,6 +10682,7 @@ impl Default for Ltc0Pkn16 {
         Ltc0Pkn16(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn16 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn16")
@@ -10456,6 +10720,7 @@ impl Default for Ltc0Pkn17 {
         Ltc0Pkn17(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn17 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn17")
@@ -10493,6 +10758,7 @@ impl Default for Ltc0Pkn18 {
         Ltc0Pkn18(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn18 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn18")
@@ -10530,6 +10796,7 @@ impl Default for Ltc0Pkn19 {
         Ltc0Pkn19(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn19 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn19")
@@ -10567,6 +10834,7 @@ impl Default for Ltc0Pkn20 {
         Ltc0Pkn20(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn20 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn20")
@@ -10604,6 +10872,7 @@ impl Default for Ltc0Pkn21 {
         Ltc0Pkn21(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn21 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn21")
@@ -10641,6 +10910,7 @@ impl Default for Ltc0Pkn210 {
         Ltc0Pkn210(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn210 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn210")
@@ -10678,6 +10948,7 @@ impl Default for Ltc0Pkn211 {
         Ltc0Pkn211(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn211 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn211")
@@ -10715,6 +10986,7 @@ impl Default for Ltc0Pkn212 {
         Ltc0Pkn212(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn212 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn212")
@@ -10752,6 +11024,7 @@ impl Default for Ltc0Pkn213 {
         Ltc0Pkn213(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn213 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn213")
@@ -10789,6 +11062,7 @@ impl Default for Ltc0Pkn214 {
         Ltc0Pkn214(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn214 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn214")
@@ -10826,6 +11100,7 @@ impl Default for Ltc0Pkn215 {
         Ltc0Pkn215(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn215 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn215")
@@ -10863,6 +11138,7 @@ impl Default for Ltc0Pkn22 {
         Ltc0Pkn22(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn22 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn22")
@@ -10900,6 +11176,7 @@ impl Default for Ltc0Pkn23 {
         Ltc0Pkn23(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn23 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn23")
@@ -10937,6 +11214,7 @@ impl Default for Ltc0Pkn24 {
         Ltc0Pkn24(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn24 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn24")
@@ -10974,6 +11252,7 @@ impl Default for Ltc0Pkn25 {
         Ltc0Pkn25(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn25 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn25")
@@ -11011,6 +11290,7 @@ impl Default for Ltc0Pkn26 {
         Ltc0Pkn26(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn26 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn26")
@@ -11048,6 +11328,7 @@ impl Default for Ltc0Pkn27 {
         Ltc0Pkn27(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn27 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn27")
@@ -11085,6 +11366,7 @@ impl Default for Ltc0Pkn28 {
         Ltc0Pkn28(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn28 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn28")
@@ -11122,6 +11404,7 @@ impl Default for Ltc0Pkn29 {
         Ltc0Pkn29(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn29 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn29")
@@ -11159,6 +11442,7 @@ impl Default for Ltc0Pkn30 {
         Ltc0Pkn30(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn30 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn30")
@@ -11196,6 +11480,7 @@ impl Default for Ltc0Pkn31 {
         Ltc0Pkn31(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn31 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn31")
@@ -11233,6 +11518,7 @@ impl Default for Ltc0Pkn310 {
         Ltc0Pkn310(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn310 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn310")
@@ -11270,6 +11556,7 @@ impl Default for Ltc0Pkn311 {
         Ltc0Pkn311(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn311 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn311")
@@ -11307,6 +11594,7 @@ impl Default for Ltc0Pkn312 {
         Ltc0Pkn312(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn312 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn312")
@@ -11344,6 +11632,7 @@ impl Default for Ltc0Pkn313 {
         Ltc0Pkn313(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn313 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn313")
@@ -11381,6 +11670,7 @@ impl Default for Ltc0Pkn314 {
         Ltc0Pkn314(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn314 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn314")
@@ -11418,6 +11708,7 @@ impl Default for Ltc0Pkn315 {
         Ltc0Pkn315(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn315 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn315")
@@ -11455,6 +11746,7 @@ impl Default for Ltc0Pkn32 {
         Ltc0Pkn32(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn32 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn32")
@@ -11492,6 +11784,7 @@ impl Default for Ltc0Pkn33 {
         Ltc0Pkn33(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn33 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn33")
@@ -11529,6 +11822,7 @@ impl Default for Ltc0Pkn34 {
         Ltc0Pkn34(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn34 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn34")
@@ -11566,6 +11860,7 @@ impl Default for Ltc0Pkn35 {
         Ltc0Pkn35(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn35 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn35")
@@ -11603,6 +11898,7 @@ impl Default for Ltc0Pkn36 {
         Ltc0Pkn36(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn36 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn36")
@@ -11640,6 +11936,7 @@ impl Default for Ltc0Pkn37 {
         Ltc0Pkn37(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn37 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn37")
@@ -11677,6 +11974,7 @@ impl Default for Ltc0Pkn38 {
         Ltc0Pkn38(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn38 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn38")
@@ -11714,6 +12012,7 @@ impl Default for Ltc0Pkn39 {
         Ltc0Pkn39(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pkn39 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pkn39")
@@ -11751,6 +12050,7 @@ impl Default for Ltc0Pknsz {
         Ltc0Pknsz(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Pknsz {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Pknsz")
@@ -11896,6 +12196,7 @@ impl Default for Ltc0Sta {
         Ltc0Sta(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Sta {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Sta")
@@ -11979,6 +12280,7 @@ impl Default for Ltc0Vid1 {
         Ltc0Vid1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Vid1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Vid1")
@@ -12036,6 +12338,7 @@ impl Default for Ltc0Vid2 {
         Ltc0Vid2(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ltc0Vid2 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ltc0Vid2")

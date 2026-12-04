@@ -190,6 +190,7 @@ impl Default for Mpra {
         Mpra(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Mpra {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Mpra")
@@ -535,6 +536,7 @@ impl Default for Pacra {
         Pacra(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pacra {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pacra")
@@ -898,6 +900,7 @@ impl Default for Pacrb {
         Pacrb(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pacrb {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pacrb")
@@ -1261,6 +1264,7 @@ impl Default for Pacrc {
         Pacrc(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pacrc {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pacrc")
@@ -1624,6 +1628,7 @@ impl Default for Pacrd {
         Pacrd(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pacrd {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pacrd")
@@ -1987,6 +1992,7 @@ impl Default for Pacre {
         Pacre(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pacre {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pacre")
@@ -2350,6 +2356,7 @@ impl Default for Pacrf {
         Pacrf(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pacrf {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pacrf")
@@ -2713,6 +2720,7 @@ impl Default for Pacrg {
         Pacrg(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pacrg {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pacrg")
@@ -3076,6 +3084,7 @@ impl Default for Pacrh {
         Pacrh(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pacrh {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pacrh")
@@ -3439,6 +3448,7 @@ impl Default for Pacri {
         Pacri(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pacri {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pacri")
@@ -3802,6 +3812,7 @@ impl Default for Pacrj {
         Pacrj(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pacrj {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pacrj")
@@ -4165,6 +4176,7 @@ impl Default for Pacrk {
         Pacrk(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pacrk {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pacrk")
@@ -4528,6 +4540,7 @@ impl Default for Pacrl {
         Pacrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pacrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pacrl")
@@ -4891,6 +4904,7 @@ impl Default for Pacrm {
         Pacrm(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pacrm {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pacrm")
@@ -5254,6 +5268,7 @@ impl Default for Pacrn {
         Pacrn(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pacrn {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pacrn")
@@ -5617,6 +5632,7 @@ impl Default for Pacro {
         Pacro(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pacro {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pacro")
@@ -5980,6 +5996,7 @@ impl Default for Pacrp {
         Pacrp(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pacrp {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pacrp")

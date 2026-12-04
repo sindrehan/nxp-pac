@@ -22,6 +22,7 @@ impl Default for Facsn {
         Facsn(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Facsn {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Facsn")
@@ -59,6 +60,7 @@ impl Default for Facss {
         Facss(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Facss {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Facss")
@@ -96,6 +98,7 @@ impl Default for Fccob {
         Fccob(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fccob {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fccob")
@@ -169,6 +172,7 @@ impl Default for Fcnfg {
         Fcnfg(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fcnfg {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fcnfg")
@@ -216,6 +220,7 @@ impl Default for Fopt {
         Fopt(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fopt {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fopt").field("opt", &self.opt()).finish()
@@ -251,6 +256,7 @@ impl Default for Fprot {
         Fprot(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fprot {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fprot").field("prot", &self.prot()).finish()
@@ -322,6 +328,7 @@ impl Default for Fsec {
         Fsec(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fsec {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fsec")
@@ -417,6 +424,7 @@ impl Default for Fstat {
         Fstat(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fstat {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fstat")
@@ -466,6 +474,7 @@ impl Default for Sacc {
         Sacc(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Sacc {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Sacc").field("sa", &self.sa()).finish()
@@ -501,6 +510,7 @@ impl Default for Xacc {
         Xacc(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Xacc {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Xacc").field("xa", &self.xa()).finish()

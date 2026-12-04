@@ -70,6 +70,7 @@ impl Default for Cesr {
         Cesr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Cesr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Cesr")
@@ -119,6 +120,7 @@ impl Default for Ear {
         Ear(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ear {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ear").field("eaddr", &self.eaddr()).finish()
@@ -202,6 +204,7 @@ impl Default for Edr {
         Edr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Edr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Edr")
@@ -251,6 +254,7 @@ impl Default for RgdWord0 {
         RgdWord0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for RgdWord0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("RgdWord0")
@@ -288,6 +292,7 @@ impl Default for RgdWord1 {
         RgdWord1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for RgdWord1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("RgdWord1")
@@ -553,6 +558,7 @@ impl Default for RgdWord2 {
         RgdWord2(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for RgdWord2 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("RgdWord2")
@@ -656,6 +662,7 @@ impl Default for RgdWord3 {
         RgdWord3(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for RgdWord3 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("RgdWord3")
@@ -929,6 +936,7 @@ impl Default for Rgdaac {
         Rgdaac(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Rgdaac {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Rgdaac")

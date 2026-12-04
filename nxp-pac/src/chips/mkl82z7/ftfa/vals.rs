@@ -1,5 +1,6 @@
 #[repr(u8)]
-#[derive(Copy, Clone, Debug, Eq, PartialEq, Ord, PartialOrd)]
+#[derive(Copy, Clone, Eq, PartialEq, Ord, PartialOrd)]
+#[cfg_attr(feature = "debug", derive(Debug))]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 pub enum Fslacc {
     #[doc = "Freescale factory access granted."]
@@ -34,7 +35,8 @@ impl From<Fslacc> for u8 {
     }
 }
 #[repr(u8)]
-#[derive(Copy, Clone, Debug, Eq, PartialEq, Ord, PartialOrd)]
+#[derive(Copy, Clone, Eq, PartialEq, Ord, PartialOrd)]
+#[cfg_attr(feature = "debug", derive(Debug))]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 pub enum Keyen {
     #[doc = "Backdoor key access disabled."]
@@ -69,7 +71,8 @@ impl From<Keyen> for u8 {
     }
 }
 #[repr(u8)]
-#[derive(Copy, Clone, Debug, Eq, PartialEq, Ord, PartialOrd)]
+#[derive(Copy, Clone, Eq, PartialEq, Ord, PartialOrd)]
+#[cfg_attr(feature = "debug", derive(Debug))]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 pub enum Meen {
     #[doc = "Mass erase is enabled."]
@@ -122,6 +125,7 @@ impl Numsg {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Numsg {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -172,6 +176,7 @@ impl Prot {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Prot {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -220,6 +225,7 @@ impl Sa {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Sa {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -252,7 +258,8 @@ impl From<Sa> for u8 {
     }
 }
 #[repr(u8)]
-#[derive(Copy, Clone, Debug, Eq, PartialEq, Ord, PartialOrd)]
+#[derive(Copy, Clone, Eq, PartialEq, Ord, PartialOrd)]
+#[cfg_attr(feature = "debug", derive(Debug))]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 pub enum Sec {
     #[doc = "MCU security status is secure."]
@@ -303,6 +310,7 @@ impl Xa {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Xa {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {

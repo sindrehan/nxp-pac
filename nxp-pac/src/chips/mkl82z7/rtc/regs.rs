@@ -142,6 +142,7 @@ impl Default for Cr {
         Cr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Cr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Cr")
@@ -251,6 +252,7 @@ impl Default for Ier {
         Ier(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ier {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ier")
@@ -336,6 +338,7 @@ impl Default for Lr {
         Lr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Lr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Lr")
@@ -467,6 +470,7 @@ impl Default for Rar {
         Rar(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Rar {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Rar")
@@ -558,6 +562,7 @@ impl Default for Sr {
         Sr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Sr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Sr")
@@ -605,6 +610,7 @@ impl Default for Tar {
         Tar(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Tar {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Tar").field("tar", &self.tar()).finish()
@@ -676,6 +682,7 @@ impl Default for Tcr {
         Tcr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Tcr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Tcr")
@@ -723,6 +730,7 @@ impl Default for Tpr {
         Tpr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Tpr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Tpr").field("tpr", &self.tpr()).finish()
@@ -758,6 +766,7 @@ impl Default for Tsr {
         Tsr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Tsr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Tsr").field("tsr", &self.tsr()).finish()
@@ -877,6 +886,7 @@ impl Default for War {
         War(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for War {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("War")

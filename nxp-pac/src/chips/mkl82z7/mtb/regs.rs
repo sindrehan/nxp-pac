@@ -34,6 +34,7 @@ impl Default for Authstat {
         Authstat(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Authstat {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Authstat")
@@ -77,6 +78,7 @@ impl Default for Base {
         Base(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Base {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Base")
@@ -114,6 +116,7 @@ impl Default for Compid {
         Compid(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Compid {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Compid")
@@ -151,6 +154,7 @@ impl Default for Devicearch {
         Devicearch(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Devicearch {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Devicearch")
@@ -192,6 +196,7 @@ impl Default for Devicecfg {
         Devicecfg(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Devicecfg {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Devicecfg")
@@ -229,6 +234,7 @@ impl Default for Devicetypid {
         Devicetypid(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Devicetypid {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Devicetypid")
@@ -294,6 +300,7 @@ impl Default for Flow {
         Flow(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Flow {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Flow")
@@ -339,6 +346,7 @@ impl Default for Lockaccess {
         Lockaccess(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Lockaccess {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Lockaccess")
@@ -380,6 +388,7 @@ impl Default for Lockstat {
         Lockstat(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Lockstat {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Lockstat")
@@ -489,6 +498,7 @@ impl Default for Master {
         Master(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Master {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Master")
@@ -542,6 +552,7 @@ impl Default for Modectrl {
         Modectrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Modectrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Modectrl")
@@ -579,6 +590,7 @@ impl Default for Periphid {
         Periphid(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Periphid {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Periphid")
@@ -628,6 +640,7 @@ impl Default for Position {
         Position(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Position {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Position")
@@ -671,6 +684,7 @@ impl Default for Tagclear {
         Tagclear(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Tagclear {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Tagclear")
@@ -708,6 +722,7 @@ impl Default for Tagset {
         Tagset(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Tagset {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Tagset")

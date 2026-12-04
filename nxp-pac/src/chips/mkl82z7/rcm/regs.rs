@@ -22,6 +22,7 @@ impl Default for Fm {
         Fm(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fm {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fm")
@@ -59,6 +60,7 @@ impl Default for Mr {
         Mr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Mr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Mr")
@@ -108,6 +110,7 @@ impl Default for Rpfc {
         Rpfc(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Rpfc {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Rpfc")
@@ -151,6 +154,7 @@ impl Default for Rpfw {
         Rpfw(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Rpfw {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Rpfw")
@@ -260,6 +264,7 @@ impl Default for Srs0 {
         Srs0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Srs0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Srs0")
@@ -349,6 +354,7 @@ impl Default for Srs1 {
         Srs1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Srs1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Srs1")
@@ -468,6 +474,7 @@ impl Default for Ssrs0 {
         Ssrs0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ssrs0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ssrs0")
@@ -557,6 +564,7 @@ impl Default for Ssrs1 {
         Ssrs1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ssrs1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ssrs1")

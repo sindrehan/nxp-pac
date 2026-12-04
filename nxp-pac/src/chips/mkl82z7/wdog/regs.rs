@@ -22,6 +22,7 @@ impl Default for Presc {
         Presc(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Presc {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Presc")
@@ -59,6 +60,7 @@ impl Default for Refresh {
         Refresh(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Refresh {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Refresh")
@@ -96,6 +98,7 @@ impl Default for Rstcnt {
         Rstcnt(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Rstcnt {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Rstcnt")
@@ -265,6 +268,7 @@ impl Default for Stctrlh {
         Stctrlh(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Stctrlh {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Stctrlh")
@@ -328,6 +332,7 @@ impl Default for Stctrll {
         Stctrll(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Stctrll {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Stctrll")
@@ -365,6 +370,7 @@ impl Default for Tmrouth {
         Tmrouth(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Tmrouth {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Tmrouth")
@@ -406,6 +412,7 @@ impl Default for Tmroutl {
         Tmroutl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Tmroutl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Tmroutl")
@@ -443,6 +450,7 @@ impl Default for Tovalh {
         Tovalh(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Tovalh {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Tovalh")
@@ -480,6 +488,7 @@ impl Default for Tovall {
         Tovall(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Tovall {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Tovall")
@@ -517,6 +526,7 @@ impl Default for Unlock {
         Unlock(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Unlock {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Unlock")
@@ -554,6 +564,7 @@ impl Default for Winh {
         Winh(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Winh {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Winh")
@@ -591,6 +602,7 @@ impl Default for Winl {
         Winl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Winl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Winl")

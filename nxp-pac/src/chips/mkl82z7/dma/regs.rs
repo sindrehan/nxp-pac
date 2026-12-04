@@ -46,6 +46,7 @@ impl Default for Cdne {
         Cdne(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Cdne {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Cdne")
@@ -115,6 +116,7 @@ impl Default for Ceei {
         Ceei(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ceei {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ceei")
@@ -184,6 +186,7 @@ impl Default for Cerq {
         Cerq(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Cerq {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Cerq")
@@ -253,6 +256,7 @@ impl Default for Cerr {
         Cerr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Cerr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Cerr")
@@ -322,6 +326,7 @@ impl Default for Cint {
         Cint(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Cint {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Cint")
@@ -463,6 +468,7 @@ impl Default for Cr {
         Cr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Cr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Cr")
@@ -544,6 +550,7 @@ impl Default for Dchpri {
         Dchpri(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Dchpri {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Dchpri")
@@ -673,6 +680,7 @@ impl Default for Ears {
         Ears(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ears {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ears")
@@ -732,6 +740,7 @@ impl Default for Eei {
         Eei(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Eei {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Eei")
@@ -791,6 +800,7 @@ impl Default for Erq {
         Erq(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Erq {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Erq")
@@ -850,6 +860,7 @@ impl Default for Err {
         Err(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Err {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Err")
@@ -1037,6 +1048,7 @@ impl Default for Es {
         Es(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Es {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Es")
@@ -1104,6 +1116,7 @@ impl Default for Hrs {
         Hrs(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Hrs {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Hrs")
@@ -1163,6 +1176,7 @@ impl Default for Int {
         Int(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Int {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Int")
@@ -1242,6 +1256,7 @@ impl Default for Seei {
         Seei(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Seei {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Seei")
@@ -1311,6 +1326,7 @@ impl Default for Serq {
         Serq(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Serq {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Serq")
@@ -1380,6 +1396,7 @@ impl Default for Ssrt {
         Ssrt(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ssrt {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ssrt")
@@ -1461,6 +1478,7 @@ impl Default for TcdAttr {
         TcdAttr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TcdAttr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TcdAttr")
@@ -1520,6 +1538,7 @@ impl Default for TcdBiterElinkno {
         TcdBiterElinkno(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TcdBiterElinkno {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TcdBiterElinkno")
@@ -1587,6 +1606,7 @@ impl Default for TcdBiterElinkyes {
         TcdBiterElinkyes(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TcdBiterElinkyes {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TcdBiterElinkyes")
@@ -1644,6 +1664,7 @@ impl Default for TcdCiterElinkno {
         TcdCiterElinkno(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TcdCiterElinkno {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TcdCiterElinkno")
@@ -1711,6 +1732,7 @@ impl Default for TcdCiterElinkyes {
         TcdCiterElinkyes(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TcdCiterElinkyes {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TcdCiterElinkyes")
@@ -1864,6 +1886,7 @@ impl Default for TcdCsr {
         TcdCsr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TcdCsr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TcdCsr")
@@ -1923,6 +1946,7 @@ impl Default for TcdDaddr {
         TcdDaddr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TcdDaddr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TcdDaddr")
@@ -1960,6 +1984,7 @@ impl Default for TcdDlastsga {
         TcdDlastsga(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TcdDlastsga {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TcdDlastsga")
@@ -1997,6 +2022,7 @@ impl Default for TcdDoff {
         TcdDoff(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TcdDoff {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TcdDoff")
@@ -2034,6 +2060,7 @@ impl Default for TcdNbytesMlno {
         TcdNbytesMlno(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TcdNbytesMlno {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TcdNbytesMlno")
@@ -2095,6 +2122,7 @@ impl Default for TcdNbytesMloffno {
         TcdNbytesMloffno(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TcdNbytesMloffno {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TcdNbytesMloffno")
@@ -2176,6 +2204,7 @@ impl Default for TcdNbytesMloffyes {
         TcdNbytesMloffyes(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TcdNbytesMloffyes {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TcdNbytesMloffyes")
@@ -2223,6 +2252,7 @@ impl Default for TcdSaddr {
         TcdSaddr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TcdSaddr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TcdSaddr")
@@ -2260,6 +2290,7 @@ impl Default for TcdSlast {
         TcdSlast(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TcdSlast {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TcdSlast")
@@ -2297,6 +2328,7 @@ impl Default for TcdSoff {
         TcdSoff(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TcdSoff {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("TcdSoff")

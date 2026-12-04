@@ -15,6 +15,7 @@ impl Getu {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Getu {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -47,7 +48,8 @@ impl From<Getu> for u8 {
     }
 }
 #[repr(u8)]
-#[derive(Copy, Clone, Debug, Eq, PartialEq, Ord, PartialOrd)]
+#[derive(Copy, Clone, Eq, PartialEq, Ord, PartialOrd)]
+#[cfg_attr(feature = "debug", derive(Debug))]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 pub enum Gpcnt0ClkSel {
     #[doc = "Disabled / Reset (default)."]
@@ -82,7 +84,8 @@ impl From<Gpcnt0ClkSel> for u8 {
     }
 }
 #[repr(u8)]
-#[derive(Copy, Clone, Debug, Eq, PartialEq, Ord, PartialOrd)]
+#[derive(Copy, Clone, Eq, PartialEq, Ord, PartialOrd)]
+#[cfg_attr(feature = "debug", derive(Debug))]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 pub enum Gpcnt1ClkSel {
     #[doc = "Disabled / Reset (default)."]
@@ -117,7 +120,8 @@ impl From<Gpcnt1ClkSel> for u8 {
     }
 }
 #[repr(u8)]
-#[derive(Copy, Clone, Debug, Eq, PartialEq, Ord, PartialOrd)]
+#[derive(Copy, Clone, Eq, PartialEq, Ord, PartialOrd)]
+#[cfg_attr(feature = "debug", derive(Debug))]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 pub enum RnckThd {
     #[doc = "Zero Threshold. RTE will not be set."]
@@ -175,6 +179,7 @@ impl RxCnt {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for RxCnt {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -205,7 +210,8 @@ impl From<RxCnt> for u8 {
     }
 }
 #[repr(u8)]
-#[derive(Copy, Clone, Debug, Eq, PartialEq, Ord, PartialOrd)]
+#[derive(Copy, Clone, Eq, PartialEq, Ord, PartialOrd)]
+#[cfg_attr(feature = "debug", derive(Debug))]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 pub enum TnckThd {
     #[doc = "TNTE will never be set; retransmission after NACK reception is disabled."]
@@ -264,6 +270,7 @@ impl TxCnt {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for TxCnt {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {

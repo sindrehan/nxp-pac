@@ -38,6 +38,7 @@ impl Default for Gichr {
         Gichr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Gichr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Gichr")
@@ -127,6 +128,7 @@ impl Default for Giclr {
         Giclr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Giclr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Giclr")
@@ -216,6 +218,7 @@ impl Default for Gpchr {
         Gpchr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Gpchr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Gpchr")
@@ -305,6 +308,7 @@ impl Default for Gpclr {
         Gpclr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Gpclr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Gpclr")
@@ -382,6 +386,7 @@ impl Default for Isfr {
         Isfr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Isfr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Isfr")
@@ -581,6 +586,7 @@ impl Default for Pcr {
         Pcr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pcr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pcr")

@@ -166,6 +166,7 @@ impl Default for Baud {
         Baud(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Baud {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Baud")
@@ -543,6 +544,7 @@ impl Default for Ctrl {
         Ctrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ctrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ctrl")
@@ -804,6 +806,7 @@ impl Default for Data {
         Data(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Data {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Data")
@@ -1017,6 +1020,7 @@ impl Default for Fifo {
         Fifo(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fifo {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fifo")
@@ -1094,6 +1098,7 @@ impl Default for Match {
         Match(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Match {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Match")
@@ -1233,6 +1238,7 @@ impl Default for Modir {
         Modir(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Modir {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Modir")
@@ -1494,6 +1500,7 @@ impl Default for Stat {
         Stat(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Stat {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Stat")
@@ -1605,6 +1612,7 @@ impl Default for Water {
         Water(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Water {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Water")

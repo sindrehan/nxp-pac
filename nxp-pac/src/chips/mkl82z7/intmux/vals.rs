@@ -15,6 +15,7 @@ impl Inte {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Inte {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -63,6 +64,7 @@ impl Intp {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Intp {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -95,7 +97,8 @@ impl From<Intp> for u32 {
     }
 }
 #[repr(u8)]
-#[derive(Copy, Clone, Debug, Eq, PartialEq, Ord, PartialOrd)]
+#[derive(Copy, Clone, Eq, PartialEq, Ord, PartialOrd)]
+#[cfg_attr(feature = "debug", derive(Debug))]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 pub enum Irqn {
     #[doc = "32 interrupt inputs."]

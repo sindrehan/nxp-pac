@@ -22,6 +22,7 @@ impl Default for Comp {
         Comp(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Comp {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Comp").field("comp", &self.comp()).finish()
@@ -57,6 +58,7 @@ impl Default for Compid {
         Compid(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Compid {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Compid")
@@ -106,6 +108,7 @@ impl Default for Ctrl {
         Ctrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ctrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ctrl")
@@ -149,6 +152,7 @@ impl Default for Devicecfg {
         Devicecfg(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Devicecfg {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Devicecfg")
@@ -186,6 +190,7 @@ impl Default for Devicetypid {
         Devicetypid(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Devicetypid {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Devicetypid")
@@ -275,6 +280,7 @@ impl Default for Fct0 {
         Fct0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fct0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fct0")
@@ -336,6 +342,7 @@ impl Default for Fct1 {
         Fct1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fct1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fct1")
@@ -379,6 +386,7 @@ impl Default for Mask {
         Mask(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Mask {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Mask").field("mask", &self.mask()).finish()
@@ -414,6 +422,7 @@ impl Default for Periphid {
         Periphid(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Periphid {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Periphid")
@@ -475,6 +484,7 @@ impl Default for Tbctrl {
         Tbctrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Tbctrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Tbctrl")

@@ -70,6 +70,7 @@ impl Default for ChCsr {
         ChCsr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ChCsr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ChCsr")
@@ -120,6 +121,7 @@ impl Default for ChIer310 {
         ChIer310(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ChIer310 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ChIer310")
@@ -158,6 +160,7 @@ impl Default for ChIpr310 {
         ChIpr310(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ChIpr310 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ChIpr310")
@@ -195,6 +198,7 @@ impl Default for ChVec {
         ChVec(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for ChVec {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("ChVec").field("vecn", &self.vecn()).finish()

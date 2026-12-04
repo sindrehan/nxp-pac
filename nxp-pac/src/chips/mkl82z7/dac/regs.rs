@@ -106,6 +106,7 @@ impl Default for C0 {
         C0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for C0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("C0")
@@ -197,6 +198,7 @@ impl Default for C1 {
         C1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for C1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("C1")
@@ -256,6 +258,7 @@ impl Default for C2 {
         C2(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for C2 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("C2")
@@ -299,6 +302,7 @@ impl Default for Dath {
         Dath(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Dath {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Dath")
@@ -336,6 +340,7 @@ impl Default for Datl {
         Datl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Datl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Datl")
@@ -397,6 +402,7 @@ impl Default for Sr {
         Sr(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Sr {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Sr")

@@ -58,6 +58,7 @@ impl Default for Data {
         Data(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Data {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Data")
@@ -285,6 +286,7 @@ impl Default for Gencs {
         Gencs(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Gencs {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Gencs")
@@ -368,6 +370,7 @@ impl Default for Tshd {
         Tshd(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Tshd {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Tshd")

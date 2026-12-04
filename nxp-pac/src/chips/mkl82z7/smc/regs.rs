@@ -46,6 +46,7 @@ impl Default for Pmctrl {
         Pmctrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pmctrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pmctrl")
@@ -127,6 +128,7 @@ impl Default for Pmprot {
         Pmprot(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pmprot {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pmprot")
@@ -174,6 +176,7 @@ impl Default for Pmstat {
         Pmstat(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Pmstat {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Pmstat")
@@ -247,6 +250,7 @@ impl Default for Stopctrl {
         Stopctrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Stopctrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Stopctrl")

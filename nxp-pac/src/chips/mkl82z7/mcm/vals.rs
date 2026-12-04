@@ -15,6 +15,7 @@ impl Amc {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Amc {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {
@@ -63,6 +64,7 @@ impl Asc {
         self.0
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Asc {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         match self.0 {

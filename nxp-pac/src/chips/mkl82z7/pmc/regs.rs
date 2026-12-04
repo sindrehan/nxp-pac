@@ -70,6 +70,7 @@ impl Default for Hvdsc1 {
         Hvdsc1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Hvdsc1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Hvdsc1")
@@ -167,6 +168,7 @@ impl Default for Lvdsc1 {
         Lvdsc1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Lvdsc1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Lvdsc1")
@@ -252,6 +254,7 @@ impl Default for Lvdsc2 {
         Lvdsc2(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Lvdsc2 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Lvdsc2")
@@ -359,6 +362,7 @@ impl Default for Regsc {
         Regsc(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Regsc {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Regsc")

@@ -58,6 +58,7 @@ impl Default for Clkdiv1 {
         Clkdiv1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Clkdiv1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Clkdiv1")
@@ -117,6 +118,7 @@ impl Default for Clkdiv2 {
         Clkdiv2(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Clkdiv2 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Clkdiv2")
@@ -172,6 +174,7 @@ impl Default for Clkdiv3 {
         Clkdiv3(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Clkdiv3 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Clkdiv3")
@@ -239,6 +242,7 @@ impl Default for Fcfg1 {
         Fcfg1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fcfg1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fcfg1")
@@ -284,6 +288,7 @@ impl Default for Fcfg2 {
         Fcfg2(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Fcfg2 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Fcfg2")
@@ -369,6 +374,7 @@ impl Default for Miscctrl {
         Miscctrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Miscctrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Miscctrl")
@@ -478,6 +484,7 @@ impl Default for Scgc4 {
         Scgc4(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Scgc4 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Scgc4")
@@ -721,6 +728,7 @@ impl Default for Scgc5 {
         Scgc5(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Scgc5 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Scgc5")
@@ -962,6 +970,7 @@ impl Default for Scgc6 {
         Scgc6(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Scgc6 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Scgc6")
@@ -1043,6 +1052,7 @@ impl Default for Scgc7 {
         Scgc7(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Scgc7 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Scgc7")
@@ -1146,6 +1156,7 @@ impl Default for Sdid {
         Sdid(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Sdid {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Sdid")
@@ -1197,6 +1208,7 @@ impl Default for Seckey0 {
         Seckey0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Seckey0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Seckey0")
@@ -1234,6 +1246,7 @@ impl Default for Seckey1 {
         Seckey1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Seckey1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Seckey1")
@@ -1271,6 +1284,7 @@ impl Default for Seckey2 {
         Seckey2(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Seckey2 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Seckey2")
@@ -1308,6 +1322,7 @@ impl Default for Seckey3 {
         Seckey3(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Seckey3 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Seckey3")
@@ -1357,6 +1372,7 @@ impl Default for Sopt1 {
         Sopt1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Sopt1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Sopt1")
@@ -1484,6 +1500,7 @@ impl Default for Sopt2 {
         Sopt2(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Sopt2 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Sopt2")
@@ -1575,6 +1592,7 @@ impl Default for Sopt5 {
         Sopt5(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Sopt5 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Sopt5")
@@ -1634,6 +1652,7 @@ impl Default for Sopt7 {
         Sopt7(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Sopt7 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Sopt7")
@@ -1725,6 +1744,7 @@ impl Default for Sopt9 {
         Sopt9(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Sopt9 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Sopt9")
@@ -1774,6 +1794,7 @@ impl Default for Uidh {
         Uidh(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uidh {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uidh").field("uid", &self.uid()).finish()
@@ -1809,6 +1830,7 @@ impl Default for Uidl {
         Uidl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uidl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uidl").field("uid", &self.uid()).finish()
@@ -1844,6 +1866,7 @@ impl Default for Uidmh {
         Uidmh(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uidmh {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uidmh").field("uid", &self.uid()).finish()
@@ -1879,6 +1902,7 @@ impl Default for Uidml {
         Uidml(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Uidml {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Uidml").field("uid", &self.uid()).finish()

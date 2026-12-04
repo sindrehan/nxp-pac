@@ -22,6 +22,7 @@ impl Default for Compid {
         Compid(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Compid {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Compid")
@@ -59,6 +60,7 @@ impl Default for Entry {
         Entry(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Entry {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Entry")
@@ -96,6 +98,7 @@ impl Default for Periphid {
         Periphid(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Periphid {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Periphid")
@@ -133,6 +136,7 @@ impl Default for Sysaccess {
         Sysaccess(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Sysaccess {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Sysaccess")
@@ -170,6 +174,7 @@ impl Default for Tablemark {
         Tablemark(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Tablemark {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Tablemark")

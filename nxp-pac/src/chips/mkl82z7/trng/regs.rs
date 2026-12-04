@@ -22,6 +22,7 @@ impl Default for Trng0Ent0 {
         Trng0Ent0(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Ent0 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Ent0")
@@ -59,6 +60,7 @@ impl Default for Trng0Ent1 {
         Trng0Ent1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Ent1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Ent1")
@@ -96,6 +98,7 @@ impl Default for Trng0Ent10 {
         Trng0Ent10(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Ent10 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Ent10")
@@ -133,6 +136,7 @@ impl Default for Trng0Ent11 {
         Trng0Ent11(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Ent11 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Ent11")
@@ -170,6 +174,7 @@ impl Default for Trng0Ent12 {
         Trng0Ent12(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Ent12 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Ent12")
@@ -207,6 +212,7 @@ impl Default for Trng0Ent13 {
         Trng0Ent13(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Ent13 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Ent13")
@@ -244,6 +250,7 @@ impl Default for Trng0Ent14 {
         Trng0Ent14(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Ent14 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Ent14")
@@ -281,6 +288,7 @@ impl Default for Trng0Ent15 {
         Trng0Ent15(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Ent15 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Ent15")
@@ -318,6 +326,7 @@ impl Default for Trng0Ent2 {
         Trng0Ent2(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Ent2 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Ent2")
@@ -355,6 +364,7 @@ impl Default for Trng0Ent3 {
         Trng0Ent3(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Ent3 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Ent3")
@@ -392,6 +402,7 @@ impl Default for Trng0Ent4 {
         Trng0Ent4(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Ent4 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Ent4")
@@ -429,6 +440,7 @@ impl Default for Trng0Ent5 {
         Trng0Ent5(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Ent5 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Ent5")
@@ -466,6 +478,7 @@ impl Default for Trng0Ent6 {
         Trng0Ent6(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Ent6 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Ent6")
@@ -503,6 +516,7 @@ impl Default for Trng0Ent7 {
         Trng0Ent7(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Ent7 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Ent7")
@@ -540,6 +554,7 @@ impl Default for Trng0Ent8 {
         Trng0Ent8(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Ent8 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Ent8")
@@ -577,6 +592,7 @@ impl Default for Trng0Ent9 {
         Trng0Ent9(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Ent9 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Ent9")
@@ -614,6 +630,7 @@ impl Default for Trng0Frqcnt {
         Trng0Frqcnt(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Frqcnt {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Frqcnt")
@@ -651,6 +668,7 @@ impl Default for Trng0Frqmax {
         Trng0Frqmax(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Frqmax {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Frqmax")
@@ -688,6 +706,7 @@ impl Default for Trng0Frqmin {
         Trng0Frqmin(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Frqmin {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Frqmin")
@@ -761,6 +780,7 @@ impl Default for Trng0IntCtrl {
         Trng0IntCtrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0IntCtrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0IntCtrl")
@@ -832,6 +852,7 @@ impl Default for Trng0IntMask {
         Trng0IntMask(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0IntMask {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0IntMask")
@@ -901,6 +922,7 @@ impl Default for Trng0IntStatus {
         Trng0IntStatus(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0IntStatus {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0IntStatus")
@@ -1090,6 +1112,7 @@ impl Default for Trng0Mctl {
         Trng0Mctl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Mctl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Mctl")
@@ -1167,6 +1190,7 @@ impl Default for Trng0Pkrcnt10 {
         Trng0Pkrcnt10(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Pkrcnt10 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Pkrcnt10")
@@ -1222,6 +1246,7 @@ impl Default for Trng0Pkrcnt32 {
         Trng0Pkrcnt32(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Pkrcnt32 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Pkrcnt32")
@@ -1277,6 +1302,7 @@ impl Default for Trng0Pkrcnt54 {
         Trng0Pkrcnt54(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Pkrcnt54 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Pkrcnt54")
@@ -1332,6 +1358,7 @@ impl Default for Trng0Pkrcnt76 {
         Trng0Pkrcnt76(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Pkrcnt76 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Pkrcnt76")
@@ -1387,6 +1414,7 @@ impl Default for Trng0Pkrcnt98 {
         Trng0Pkrcnt98(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Pkrcnt98 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Pkrcnt98")
@@ -1442,6 +1470,7 @@ impl Default for Trng0Pkrcntba {
         Trng0Pkrcntba(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Pkrcntba {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Pkrcntba")
@@ -1497,6 +1526,7 @@ impl Default for Trng0Pkrcntdc {
         Trng0Pkrcntdc(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Pkrcntdc {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Pkrcntdc")
@@ -1552,6 +1582,7 @@ impl Default for Trng0Pkrcntfe {
         Trng0Pkrcntfe(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Pkrcntfe {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Pkrcntfe")
@@ -1595,6 +1626,7 @@ impl Default for Trng0Pkrmax {
         Trng0Pkrmax(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Pkrmax {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Pkrmax")
@@ -1632,6 +1664,7 @@ impl Default for Trng0Pkrrng {
         Trng0Pkrrng(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Pkrrng {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Pkrrng")
@@ -1669,6 +1702,7 @@ impl Default for Trng0Pkrsq {
         Trng0Pkrsq(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Pkrsq {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Pkrsq")
@@ -1706,6 +1740,7 @@ impl Default for Trng0Sblim {
         Trng0Sblim(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Sblim {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Sblim")
@@ -1743,6 +1778,7 @@ impl Default for Trng0Scmc {
         Trng0Scmc(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Scmc {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Scmc")
@@ -1792,6 +1828,7 @@ impl Default for Trng0Scmisc {
         Trng0Scmisc(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Scmisc {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Scmisc")
@@ -1847,6 +1884,7 @@ impl Default for Trng0Scml {
         Trng0Scml(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Scml {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Scml")
@@ -1902,6 +1940,7 @@ impl Default for Trng0Scr1c {
         Trng0Scr1c(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Scr1c {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Scr1c")
@@ -1957,6 +1996,7 @@ impl Default for Trng0Scr1l {
         Trng0Scr1l(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Scr1l {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Scr1l")
@@ -2012,6 +2052,7 @@ impl Default for Trng0Scr2c {
         Trng0Scr2c(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Scr2c {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Scr2c")
@@ -2067,6 +2108,7 @@ impl Default for Trng0Scr2l {
         Trng0Scr2l(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Scr2l {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Scr2l")
@@ -2122,6 +2164,7 @@ impl Default for Trng0Scr3c {
         Trng0Scr3c(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Scr3c {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Scr3c")
@@ -2177,6 +2220,7 @@ impl Default for Trng0Scr3l {
         Trng0Scr3l(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Scr3l {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Scr3l")
@@ -2232,6 +2276,7 @@ impl Default for Trng0Scr4c {
         Trng0Scr4c(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Scr4c {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Scr4c")
@@ -2287,6 +2332,7 @@ impl Default for Trng0Scr4l {
         Trng0Scr4l(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Scr4l {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Scr4l")
@@ -2342,6 +2388,7 @@ impl Default for Trng0Scr5c {
         Trng0Scr5c(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Scr5c {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Scr5c")
@@ -2397,6 +2444,7 @@ impl Default for Trng0Scr5l {
         Trng0Scr5l(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Scr5l {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Scr5l")
@@ -2452,6 +2500,7 @@ impl Default for Trng0Scr6pc {
         Trng0Scr6pc(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Scr6pc {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Scr6pc")
@@ -2507,6 +2556,7 @@ impl Default for Trng0Scr6pl {
         Trng0Scr6pl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Scr6pl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Scr6pl")
@@ -2562,6 +2612,7 @@ impl Default for Trng0Sdctl {
         Trng0Sdctl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Sdctl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Sdctl")
@@ -2629,6 +2680,7 @@ impl Default for Trng0SecCfg {
         Trng0SecCfg(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0SecCfg {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0SecCfg")
@@ -2866,6 +2918,7 @@ impl Default for Trng0Status {
         Trng0Status(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Status {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Status")
@@ -2939,6 +2992,7 @@ impl Default for Trng0Totsam {
         Trng0Totsam(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Totsam {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Totsam")
@@ -3000,6 +3054,7 @@ impl Default for Trng0Vid1 {
         Trng0Vid1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Vid1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Vid1")
@@ -3081,6 +3136,7 @@ impl Default for Trng0Vid2 {
         Trng0Vid2(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Trng0Vid2 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Trng0Vid2")

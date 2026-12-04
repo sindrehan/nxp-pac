@@ -22,6 +22,7 @@ impl Default for Crch {
         Crch(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Crch {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Crch").field("crch", &self.crch()).finish()
@@ -57,6 +58,7 @@ impl Default for Crchl {
         Crchl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Crchl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Crchl")
@@ -94,6 +96,7 @@ impl Default for Crchu {
         Crchu(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Crchu {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Crchu")
@@ -131,6 +134,7 @@ impl Default for Crcl {
         Crcl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Crcl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Crcl").field("crcl", &self.crcl()).finish()
@@ -166,6 +170,7 @@ impl Default for Crcll {
         Crcll(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Crcll {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Crcll")
@@ -203,6 +208,7 @@ impl Default for Crclu {
         Crclu(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Crclu {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Crclu")
@@ -288,6 +294,7 @@ impl Default for Ctrl {
         Ctrl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ctrl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ctrl")
@@ -385,6 +392,7 @@ impl Default for Ctrlhu {
         Ctrlhu(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Ctrlhu {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Ctrlhu")
@@ -470,6 +478,7 @@ impl Default for Data {
         Data(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Data {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Data")
@@ -529,6 +538,7 @@ impl Default for Gpoly {
         Gpoly(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Gpoly {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Gpoly")
@@ -572,6 +582,7 @@ impl Default for Gpolyh {
         Gpolyh(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Gpolyh {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Gpolyh")
@@ -609,6 +620,7 @@ impl Default for Gpolyhl {
         Gpolyhl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Gpolyhl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Gpolyhl")
@@ -646,6 +658,7 @@ impl Default for Gpolyhu {
         Gpolyhu(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Gpolyhu {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Gpolyhu")
@@ -683,6 +696,7 @@ impl Default for Gpolyl {
         Gpolyl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Gpolyl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Gpolyl")
@@ -720,6 +734,7 @@ impl Default for Gpolyll {
         Gpolyll(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Gpolyll {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Gpolyll")
@@ -757,6 +772,7 @@ impl Default for Gpolylu {
         Gpolylu(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Gpolylu {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Gpolylu")

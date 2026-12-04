@@ -22,6 +22,7 @@ impl Default for Atcvh {
         Atcvh(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Atcvh {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Atcvh")
@@ -59,6 +60,7 @@ impl Default for Atcvl {
         Atcvl(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Atcvl {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Atcvl")
@@ -144,6 +146,7 @@ impl Default for C1 {
         C1(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for C1 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("C1")
@@ -265,6 +268,7 @@ impl Default for C2 {
         C2(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for C2 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("C2")
@@ -318,6 +322,7 @@ impl Default for C3 {
         C3(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for C3 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("C3")
@@ -391,6 +396,7 @@ impl Default for C4 {
         C4(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for C4 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("C4")
@@ -462,6 +468,7 @@ impl Default for C5 {
         C5(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for C5 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("C5")
@@ -543,6 +550,7 @@ impl Default for C6 {
         C6(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for C6 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("C6")
@@ -590,6 +598,7 @@ impl Default for C7 {
         C7(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for C7 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("C7")
@@ -663,6 +672,7 @@ impl Default for C8 {
         C8(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for C8 {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("C8")
@@ -782,6 +792,7 @@ impl Default for S {
         S(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for S {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("S")
@@ -895,6 +906,7 @@ impl Default for Sc {
         Sc(0)
     }
 }
+#[cfg(feature = "debug")]
 impl core::fmt::Debug for Sc {
     fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
         f.debug_struct("Sc")
